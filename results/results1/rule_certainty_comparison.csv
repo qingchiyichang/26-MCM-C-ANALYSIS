@@ -1,0 +1,5 @@
+,certainty_score,certainty_score,certainty_score,estimated_fan_votes,estimated_fan_votes,total_judge_score,total_judge_score
+,mean,std,count,mean,std,mean,std
+voting_rule,,,,,,,
+percent_based,0.463,0.049,1997,32495.473,11801.47,25.778,5.836
+rank_based,0.505,0.053,780,2954.988,1285.013,26.508,7.413

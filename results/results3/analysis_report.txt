@@ -1,0 +1,65 @@
+
+# DWTS Problem 3 Analysis Report
+## Analysis of Contestant Characteristics Impact on Performance
+
+### 1. Data Overview
+- Total players analyzed: 408
+- Time period: Seasons 1-34
+- Key metrics: Judge scores, fan votes, survival weeks
+
+### 2. Key Findings
+
+#### 2.1 Descriptive Statistics
+- Best age for judges: 25-35 years (avg score: 25.1)
+- Best age for fans: 35-45 years (avg votes: 19906)
+- Top industry for judge scores: Sports (avg score: 24.5)
+- Top industry for fan votes: Entertainment (avg votes: 20707)
+
+#### 2.2 Professional Dancer Impact
+- Number of significant dancers (guided 3+ players): 36
+- Top performer: Derek Hough
+- Average performance score of top dancers: 73.2
+
+#### 2.3 Regression Analysis
+- Judge score model R²: 0.183
+- Fan votes model R²: 0.056
+- Most features affect judges and fans differently
+
+#### 2.4 Comparative Analysis
+- Features analyzed: 3
+- Age effect: Negative for judges, positive for fans
+- Industry effects vary significantly between judges and fans
+
+#### 2.5 Survival Analysis
+- Key survival factors identified
+- Finalist probability model developed
+- Feature importance quantified
+
+### 3. Answer to Research Questions
+
+#### 3.1 How do contestant characteristics impact performance?
+- Age: Younger contestants score better with judges, older contestants get more fan votes
+- Industry: Athletes perform best technically, entertainers get most fan support
+- Professional dancer: Has significant impact on both judge scores and fan votes
+
+#### 3.2 Do characteristics affect judge scores and fan votes in the same way?
+- NO, they affect them differently:
+  - Age: Opposite effects (negative for judges, positive for fans)
+  - Industry: Different magnitude of effects
+  - Region: Different patterns of influence
+
+#### 3.3 Impact magnitude:
+1. Professional dancer choice: Most impactful factor
+2. Age: Strong opposite effects on judges vs fans
+3. Industry: Moderate effects with different patterns
+
+### 4. Implications for Problem 4
+This analysis provides the basis for designing a "fairer" voting system by:
+1. Understanding natural advantages of different contestant types
+2. Quantifying the differential impact on judges vs fans
+3. Identifying areas where rule adjustments could improve fairness
+
+### 5. Files Generated
+All visualizations and data files saved to 'results3/' directory.
+
+Analysis completed: 2026-01-30 17:43:42

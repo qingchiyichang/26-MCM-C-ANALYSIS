@@ -1,0 +1,336 @@
+season,week,n_contestants,actual_eliminated,predicted_eliminated,match,match_type
+1,1,6,None,None,True,no_elimination
+1,2,6,Trista Sutter,Kelly Monaco,False,incorrect
+1,3,5,Evander Holyfield,Evander Holyfield,True,correct
+1,4,4,Rachel Hunter,John O'Hurley,False,incorrect
+1,5,3,None,None,True,no_elimination
+1,6,2,None,None,True,no_elimination
+2,1,10,Kenny Mayne,Master P,False,incorrect
+2,2,9,Tatum O'Neal,Tatum O'Neal,True,correct
+2,3,8,Giselle Fernandez,Jerry Rice,False,incorrect
+2,4,7,Master P,Master P,True,correct
+2,5,6,Tia Carrere,Tia Carrere,True,correct
+2,6,5,George Hamilton,George Hamilton,True,correct
+2,7,4,Lisa Rinna,Lisa Rinna,True,correct
+2,8,3,None,None,True,no_elimination
+3,1,11,Tucker Carlson,Tucker Carlson,True,correct
+3,2,10,Shanna Moakler,Shanna Moakler,True,correct
+3,3,9,Harry Hamlin,Harry Hamlin,True,correct
+3,4,8,Vivica A. Fox,Vivica A. Fox,True,correct
+3,5,7,Willa Ford,Willa Ford,True,correct
+3,6,5,None,None,True,no_elimination
+3,7,5,Jerry Springer,Jerry Springer,True,correct
+3,8,4,Monique Coleman,Monique Coleman,True,correct
+3,9,3,None,None,True,no_elimination
+3,10,2,None,None,True,no_elimination
+4,1,11,None,None,True,no_elimination
+4,2,11,Paulina Porizkova,Paulina Porizkova,True,correct
+4,3,10,Shandi Finnessey,Shandi Finnessey,True,correct
+4,4,9,Leeza Gibbons,Leeza Gibbons,True,correct
+4,5,8,Clyde Drexler,Clyde Drexler,True,correct
+4,6,7,Heather Mills,Heather Mills,True,correct
+4,7,6,John Ratzenberger,John Ratzenberger,True,correct
+4,8,5,Billy Ray Cyrus,Billy Ray Cyrus,True,correct
+4,9,4,Ian Ziering,Ian Ziering,True,correct
+4,10,3,None,None,True,no_elimination
+5,1,12,Josie Maran,Josie Maran,True,correct
+5,2,11,Albert Reed,Albert Reed,True,correct
+5,3,10,Wayne Newton,Wayne Newton,True,correct
+5,4,9,Floyd Mayweather Jr. ,Floyd Mayweather Jr. ,True,correct
+5,5,8,Mark Cuban,Mark Cuban,True,correct
+5,6,7,Sabrina Bryan,Sabrina Bryan,True,correct
+5,7,6,Jane Seymour,Jane Seymour,True,correct
+5,8,5,Cameron Mathison,Cameron Mathison,True,correct
+5,9,4,Jennie Garth,Jennie Garth,True,correct
+5,10,3,None,None,True,no_elimination
+6,1,12,None,None,True,no_elimination
+6,2,12,Monica Seles,Monica Seles,True,correct
+6,3,10,Steve Guttenberg,Steve Guttenberg,True,correct
+6,4,9,Adam Carolla,Adam Carolla,True,correct
+6,5,8,Priscilla Presley,Priscilla Presley,True,correct
+6,6,7,Marlee Matlin,Marlee Matlin,True,correct
+6,7,6,Shannon Elizabeth,Shannon Elizabeth,True,correct
+6,8,5,Mario,Mario,True,correct
+6,9,4,Marissa Jaret Winokur,Marissa Jaret Winokur,True,correct
+6,10,3,None,None,True,no_elimination
+7,1,13,Ted McGinley,Ted McGinley,True,correct
+7,2,11,Kim Kardashian,Kim Kardashian,True,correct
+7,3,9,None,None,True,no_elimination
+7,4,9,Rocco DiSpirito,Rocco DiSpirito,True,correct
+7,5,8,Toni Braxton,Toni Braxton,True,correct
+7,6,7,Cloris Leachman,Cloris Leachman,True,correct
+7,7,6,Susan Lucci,Susan Lucci,True,correct
+7,8,5,Maurice Greene,Maurice Greene,True,correct
+7,9,4,Cody Linley,Cody Linley,True,correct
+7,10,3,None,None,True,no_elimination
+8,1,13,None,None,True,no_elimination
+8,2,13,Belinda Carlisle,Belinda Carlisle,True,correct
+8,3,12,Denise Richards,Denise Richards,True,correct
+8,4,11,Steve Wozniak,Steve Wozniak,True,correct
+8,5,9,David Alan Grier,David Alan Grier,True,correct
+8,6,8,Steve-O,Steve-O,True,correct
+8,7,7,Lawrence Taylor,Lawrence Taylor,True,correct
+8,8,6,Chuck Wicks,Chuck Wicks,True,correct
+8,9,5,Lil' Kim,Lil' Kim,True,correct
+8,10,4,Ty Murray,Ty Murray,True,correct
+8,11,3,None,None,True,no_elimination
+9,1,16,Ashley Hamiliton,Ashley Hamiliton,True,correct
+9,2,14,Kathy Ireland,Kathy Ireland,True,correct
+9,3,13,Debi Mazar,Debi Mazar,True,correct
+9,4,11,Chuck Liddell,Chuck Liddell,True,correct
+9,5,10,Natalie Coughlin,Natalie Coughlin,True,correct
+9,6,9,Melissa Joan Hart,Melissa Joan Hart,True,correct
+9,7,7,Mark Dacascos,Mark Dacascos,True,correct
+9,8,5,Aaron Carter,Aaron Carter,True,correct
+9,9,4,Joanna Krupa,Joanna Krupa,True,correct
+9,10,3,None,None,True,no_elimination
+10,1,11,None,None,True,no_elimination
+10,2,11,Shannen Doherty,Shannen Doherty,True,correct
+10,3,10,Buzz Aldrin,Buzz Aldrin,True,correct
+10,4,9,Aiden Turner,Aiden Turner,True,correct
+10,5,8,Kate Gosselin,Kate Gosselin,True,correct
+10,6,7,Jake Pavelka,Jake Pavelka,True,correct
+10,7,6,Pamela Anderson,Pamela Anderson,True,correct
+10,8,5,Niecy Nash,Niecy Nash,True,correct
+10,9,4,Chad Ochocinco,Chad Ochocinco,True,correct
+10,10,3,None,None,True,no_elimination
+11,1,12,David Hasselhoff,David Hasselhoff,True,correct
+11,2,11,Michael Bolton,Michael Bolton,True,correct
+11,3,10,Margaret Cho,Margaret Cho,True,correct
+11,4,9,The Situation,The Situation,True,correct
+11,5,8,Florence Henderson,Florence Henderson,True,correct
+11,6,7,Audrina Patridge,Audrina Patridge,True,correct
+11,7,6,Rick Fox,Rick Fox,True,correct
+11,8,5,Kurt Warner,Kurt Warner,True,correct
+11,9,4,Brandy,Brandy,True,correct
+11,10,3,None,None,True,no_elimination
+12,1,11,None,None,True,no_elimination
+12,2,11,Mike Catherwood,Mike Catherwood,True,correct
+12,3,10,Wendy Williams,Wendy Williams,True,correct
+12,4,9,Sugar Ray Leonard,Sugar Ray Leonard,True,correct
+12,5,8,Petra Nemcova,Petra Nemcova,True,correct
+12,6,7,Chris Jericho,Chris Jericho,True,correct
+12,7,6,Kendra Wilkinson,Kendra Wilkinson,True,correct
+12,8,5,Romeo,Romeo,True,correct
+12,9,4,Ralph Macchio,Ralph Macchio,True,correct
+12,10,3,None,None,True,no_elimination
+13,1,12,Metta World Peace (Ron),Metta World Peace (Ron),True,correct
+13,2,11,Elisabetta Canalis,Elisabetta Canalis,True,correct
+13,3,10,Kristin Cavallari,Kristin Cavallari,True,correct
+13,4,9,Chynna Phillips,Chynna Phillips,True,correct
+13,5,8,Carson Kressley,Carson Kressley,True,correct
+13,6,7,Chaz Bono,Chaz Bono,True,correct
+13,7,6,David Arquette,David Arquette,True,correct
+13,8,5,Nancy Grace,Nancy Grace,True,correct
+13,9,4,Hope Solo,Hope Solo,True,correct
+13,10,3,None,None,True,no_elimination
+14,1,12,None,None,True,no_elimination
+14,2,12,Martina Navratilova,Martina Navratilova,True,correct
+14,3,11,Jack Wagner,Jack Wagner,True,correct
+14,4,10,Sherri Sheperd,Sherri Sheperd,True,correct
+14,5,9,Gavin DeGraw,Gavin DeGraw,True,correct
+14,6,8,Gladys Knight,Gladys Knight,True,correct
+14,7,7,Jaleel White,Jaleel White,True,correct
+14,8,6,Roshon Fegan,Roshon Fegan,True,correct
+14,9,4,Maria Menounos,Maria Menounos,True,correct
+14,10,3,None,None,True,no_elimination
+15,1,13,Pamela Anderson,Pamela Anderson,True,correct
+15,2,12,Joey Fatone,Joey Fatone,True,correct
+15,3,11,Helio Castroneves,Helio Castroneves,True,correct
+15,4,9,Bristol Palin,Bristol Palin,True,correct
+15,5,8,None,None,True,no_elimination
+15,6,8,Sabrina Bryan,Sabrina Bryan,True,correct
+15,7,7,None,None,True,no_elimination
+15,8,7,Gilles Marini,Gilles Marini,True,correct
+15,9,5,Apolo Anton Ohno,Apolo Anton Ohno,True,correct
+15,10,3,None,None,True,no_elimination
+16,1,12,None,None,True,no_elimination
+16,2,12,None,None,True,no_elimination
+16,3,11,Wynonna Judd,Wynonna Judd,True,correct
+16,4,10,Lisa Vanderpump,Lisa Vanderpump,True,correct
+16,5,9,D. L. Hughley,D. L. Hughley,True,correct
+16,6,8,Victor Ortiz,Victor Ortiz,True,correct
+16,7,7,Andy Dick,Andy Dick,True,correct
+16,8,6,Sean Lowe,Sean Lowe,True,correct
+16,9,5,Ingo Rademacher,Ingo Rademacher,True,correct
+16,10,4,Alexandra Raisman,Alexandra Raisman,True,correct
+17,1,12,None,None,True,no_elimination
+17,2,12,Keyshawn Johnson,Keyshawn Johnson,True,correct
+17,3,11,Bill Nye,Bill Nye,True,correct
+17,4,10,Valerie Harper,Valerie Harper,True,correct
+17,5,9,Christina Milian,Christina Milian,True,correct
+17,6,8,None,None,True,no_elimination
+17,7,8,"Nicole ""Snooki"" Polizzi","Nicole ""Snooki"" Polizzi",True,correct
+17,8,7,Brant Daugherty,Brant Daugherty,True,correct
+17,9,6,Elizabeth Berkley Lauren,Elizabeth Berkley Lauren,True,correct
+17,10,5,Leah Remini,Leah Remini,True,correct
+17,11,4,Bill Engvall,Bill Engvall,True,correct
+18,1,12,None,None,True,no_elimination
+18,2,11,Sean Avery,Sean Avery,True,correct
+18,3,9,None,None,True,no_elimination
+18,4,9,None,None,True,no_elimination
+18,5,9,Cody Simpson,Cody Simpson,True,correct
+18,6,8,Drew Carey,Drew Carey,True,correct
+18,7,7,NeNe Leakes,NeNe Leakes,True,correct
+18,8,6,Danica McKellar,Danica McKellar,True,correct
+18,9,5,Charlie White,Charlie White,True,correct
+18,10,4,James Maslow,James Maslow,True,correct
+19,1,13,Lolo Jones,Lolo Jones,True,correct
+19,2,12,Tavis Smiley,Tavis Smiley,True,correct
+19,3,11,Randy Couture,Randy Couture,True,correct
+19,4,10,Betsey Johnson,Betsey Johnson,True,correct
+19,5,9,None,None,True,no_elimination
+19,6,9,Jonathan Bennett,Jonathan Bennett,True,correct
+19,7,8,Antonio Sabato Jr.,Antonio Sabato Jr.,True,correct
+19,8,7,Michael Waltrip,Michael Waltrip,True,correct
+19,9,6,Lea Thompson,Lea Thompson,True,correct
+19,10,5,Tommy Chong,Tommy Chong,True,correct
+19,11,4,Bethany Mota,Bethany Mota,True,correct
+20,1,12,None,None,True,no_elimination
+20,2,12,Redfoo,Redfoo,True,correct
+20,3,11,Charlotte McKinney,Charlotte McKinney,True,correct
+20,4,10,Michael Sam,Michael Sam,True,correct
+20,5,9,Suzanne Somers,Suzanne Somers,True,correct
+20,6,8,Patti LaBelle,Patti LaBelle,True,correct
+20,7,7,Willow Shields,Willow Shields,True,correct
+20,8,6,Robert Herjavec,Robert Herjavec,True,correct
+20,9,4,Nastia Liukin,Nastia Liukin,True,correct
+20,10,3,None,None,True,no_elimination
+21,1,13,None,None,True,no_elimination
+21,2,13,Victor Espinoza,Victor Espinoza,True,correct
+21,3,10,None,None,True,no_elimination
+21,4,10,Gary Busey,Gary Busey,True,correct
+21,5,9,None,None,True,no_elimination
+21,6,9,Paula Deen,Paula Deen,True,correct
+21,7,8,Hayes Grier,Hayes Grier,True,correct
+21,8,7,Andy Grammer,Andy Grammer,True,correct
+21,9,6,Alexa PenaVega,Alexa PenaVega,True,correct
+21,10,4,None,None,True,no_elimination
+21,11,4,Carlos PenaVega,Carlos PenaVega,True,correct
+22,1,12,None,None,True,no_elimination
+22,2,12,Geraldo Rivera,Geraldo Rivera,True,correct
+22,3,11,Mischa Barton,Mischa Barton,True,correct
+22,4,10,Marla Maples,Marla Maples,True,correct
+22,5,9,None,None,True,no_elimination
+22,6,9,Doug Flutie,Doug Flutie,True,correct
+22,7,8,Kim Fields,Kim Fields,True,correct
+22,8,6,Jodie Sweetin,Jodie Sweetin,True,correct
+22,9,5,Antonio Brown,Antonio Brown,True,correct
+22,10,3,None,None,True,no_elimination
+23,1,13,None,None,True,no_elimination
+23,2,13,Jake T. Austin,Jake T. Austin,True,correct
+23,3,12,Rick Perry,Rick Perry,True,correct
+23,4,11,Babyface,Babyface,True,correct
+23,5,9,None,None,True,no_elimination
+23,6,9,Amber Rose,Amber Rose,True,correct
+23,7,8,Maureen McCormick,Maureen McCormick,True,correct
+23,8,7,Ryan Lochte,Ryan Lochte,True,correct
+23,9,6,Marilu Henner,Marilu Henner,True,correct
+23,10,5,Terra Jole,Terra Jole,True,correct
+23,11,4,Jana Kramer,Jana Kramer,True,correct
+24,1,12,None,None,True,no_elimination
+24,2,12,Chris Kattan,Chris Kattan,True,correct
+24,3,11,Charo,Charo,True,correct
+24,4,10,Mr. T,Mr. T,True,correct
+24,5,9,Erika Jayne,Erika Jayne,True,correct
+24,6,8,Heather Morris,Heather Morris,True,correct
+24,7,7,Nancy Kerrigan,Nancy Kerrigan,True,correct
+24,8,5,Bonner Bolton,Bonner Bolton,True,correct
+24,9,4,Simone Biles,Simone Biles,True,correct
+24,10,3,None,None,True,no_elimination
+25,1,13,None,None,True,no_elimination
+25,2,13,Barbara Corcoran,Barbara Corcoran,True,correct
+25,3,11,None,None,True,no_elimination
+25,4,11,Derek Fisher,Derek Fisher,True,correct
+25,5,10,Sasha Pieterse,Sasha Pieterse,True,correct
+25,6,9,Nick Lachey,Nick Lachey,True,correct
+25,7,8,Nikki Bella,Nikki Bella,True,correct
+25,8,6,Terrell Owens,Terrell Owens,True,correct
+25,9,5,Victoria Arlen,Victoria Arlen,True,correct
+25,10,4,Drew Scott,Drew Scott,True,correct
+26,1,10,Jamie Anderson,Jamie Anderson,True,correct
+26,2,8,Kareem Abdul-Jabbar,Kareem Abdul-Jabbar,True,correct
+26,3,6,Jennie Finch Daigle,Jennie Finch Daigle,True,correct
+26,4,3,None,None,True,no_elimination
+27,1,13,Nikki Glaser,Nikki Glaser,True,correct
+27,2,12,Danelle Umstead,Danelle Umstead,True,correct
+27,3,11,Nancy McKeon,Nancy McKeon,True,correct
+27,4,10,Tinashe,Tinashe,True,correct
+27,5,9,None,None,True,no_elimination
+27,6,9,Mary Lou Retton,Mary Lou Retton,True,correct
+27,7,8,John Schneider,John Schneider,True,correct
+27,8,6,Juan Pablo Di Pace,Juan Pablo Di Pace,True,correct
+27,9,4,None,None,True,no_elimination
+28,1,12,None,None,True,no_elimination
+28,2,12,Mary Wilson,Lamar Odom,False,incorrect
+28,3,10,None,None,True,no_elimination
+28,4,10,Lamar Odom,Lamar Odom,True,correct
+28,5,9,None,None,True,no_elimination
+28,6,9,Sailor Brinkley-Cook,Sean Spicer,False,incorrect
+28,7,8,Karamo Brown,Sean Spicer,False,incorrect
+28,8,7,Kate Flannery,Sean Spicer,False,incorrect
+28,9,6,Sean Spicer,Sean Spicer,True,correct
+28,10,5,James Van Der Beek,James Van Der Beek,True,correct
+28,11,4,None,None,True,no_elimination
+29,1,15,None,None,True,no_elimination
+29,2,15,Charles Oakley,Charles Oakley,True,correct
+29,3,14,Carole Baskin,Carole Baskin,True,correct
+29,4,13,Anne Heche,Nelly,False,incorrect
+29,5,12,Jesse Metcalfe,Jesse Metcalfe,True,correct
+29,6,11,Veron Davis,Skai Jackson,False,incorrect
+29,7,10,Monica Aldama,Monica Aldama,True,correct
+29,8,8,Chrishell Stause,Nelly,False,incorrect
+29,9,7,AJ McLean,AJ McLean,True,correct
+29,10,6,Skai Jackson,Nelly,False,incorrect
+29,11,4,None,None,True,no_elimination
+30,1,15,None,None,True,no_elimination
+30,2,15,Martin Kove,Martin Kove,True,correct
+30,3,14,Christine Chiu,Iman Shumpert,False,incorrect
+30,4,13,Brian Austin Green,Brian Austin Green,True,correct
+30,5,11,Melanie C,Iman Shumpert,False,incorrect
+30,6,10,Kenya Moore,Kenya Moore,True,correct
+30,7,9,"Mike ""The Miz"" Mizanin","Mike ""The Miz"" Mizanin",True,correct
+30,8,8,Jimmie Allen,Jimmie Allen,True,correct
+30,9,6,Melora Hardin,Melora Hardin,True,correct
+30,10,4,None,None,True,no_elimination
+31,1,16,Jason Lewis,Jason Lewis,True,correct
+31,2,15,Teresa Giudice,Cheryl Ladd,False,incorrect
+31,3,14,Cheryl Ladd,Cheryl Ladd,True,correct
+31,4,13,Sam Champion,Sam Champion,True,correct
+31,5,12,Joseph Baena,Vinny Guadagnino,False,incorrect
+31,6,10,Jessie James Decker,Jessie James Decker,True,correct
+31,7,9,Jordin Sparks,Jordin Sparks,True,correct
+31,8,8,Heidi D'Amelio,Heidi D'Amelio,True,correct
+31,9,6,Trevor Donovan,Trevor Donovan,True,correct
+31,10,4,None,None,True,no_elimination
+32,1,14,Matt Walsh,Harry Jowsey,False,incorrect
+32,2,13,Jamie Lynn Spears,Adrian Peterson,False,incorrect
+32,3,12,Tyson Beckford,Tyson Beckford,True,correct
+32,4,11,Adrian Peterson,Alyson Hannigan,False,incorrect
+32,5,10,Mira Sorvino,Mira Sorvino,True,correct
+32,6,9,Mauricio Umansky,Harry Jowsey,False,incorrect
+32,7,8,Lele Pons,Harry Jowsey,False,incorrect
+32,8,7,Barry Williams,Harry Jowsey,False,incorrect
+32,9,6,Harry Jowsey,Harry Jowsey,True,correct
+32,10,5,None,None,True,no_elimination
+32,11,5,None,None,True,no_elimination
+33,1,13,None,None,True,no_elimination
+33,2,13,Tori Spelling,Reginald VelJohnson,False,incorrect
+33,3,11,Eric Roberts,Eric Roberts,True,correct
+33,4,9,Brooks Nader,Dwight Howard ,False,incorrect
+33,5,8,Phaedra Parks,Phaedra Parks,True,correct
+33,6,7,Jenn Tran,Ilona Maher,False,incorrect
+33,7,6,Dwight Howard ,Dwight Howard ,True,correct
+33,8,5,None,None,True,no_elimination
+33,9,5,None,None,True,no_elimination
+34,1,14,None,None,True,no_elimination
+34,2,14,Corey Feldman,Corey Feldman,True,correct
+34,3,12,Lauren Jauregui,Andy Richter,False,incorrect
+34,4,11,Hilaria Baldwin,Scott Hoying,False,incorrect
+34,5,10,None,None,True,no_elimination
+34,6,10,Scott Hoying,Andy Richter,False,incorrect
+34,7,9,Jen Affleck,Andy Richter,False,incorrect
+34,8,8,Danielle Fishel,Danielle Fishel,True,correct
+34,9,7,Andy Richter,Andy Richter,True,correct
+34,10,6,Whitney Leavitt,Dylan Efron,False,incorrect
+34,11,5,None,None,True,no_elimination

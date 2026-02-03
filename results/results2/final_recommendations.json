@@ -1,0 +1,78 @@
+{
+  "method_comparison": {
+    "total_weeks_analyzed": 335,
+    "agreement_rate": 68.05970149253731,
+    "rank_method_fan_friendly": 100.0,
+    "percent_method_fan_friendly": 0.0
+  },
+  "controversy_cases": [
+    {
+      "player": "Jerry Rice",
+      "season": 2,
+      "final_placement": 2,
+      "weeks_with_lowest_judge": 1,
+      "rank_elimination_risk": 37.5,
+      "percent_elimination_risk": 12.5,
+      "rank_elimination_week": 3,
+      "percent_elimination_week": 8,
+      "actual_elimination_week": "Never",
+      "preferred_method": "Percent"
+    },
+    {
+      "player": "Billy Ray Cyrus",
+      "season": 4,
+      "final_placement": 5,
+      "weeks_with_lowest_judge": 1,
+      "rank_elimination_risk": 37.5,
+      "percent_elimination_risk": 25.0,
+      "rank_elimination_week": 1,
+      "percent_elimination_week": 1,
+      "actual_elimination_week": 8,
+      "preferred_method": "Percent"
+    },
+    {
+      "player": "Bristol Palin",
+      "season": 11,
+      "final_placement": 3,
+      "weeks_with_lowest_judge": 1,
+      "rank_elimination_risk": 50.0,
+      "percent_elimination_risk": 10.0,
+      "rank_elimination_week": 5,
+      "percent_elimination_week": 10,
+      "actual_elimination_week": "Never",
+      "preferred_method": "Percent"
+    },
+    {
+      "player": "Bobby Bones",
+      "season": 27,
+      "final_placement": 1,
+      "weeks_with_lowest_judge": 1,
+      "rank_elimination_risk": 22.22222222222222,
+      "percent_elimination_risk": 11.11111111111111,
+      "rank_elimination_week": 8,
+      "percent_elimination_week": 9,
+      "actual_elimination_week": "Never",
+      "preferred_method": "Percent"
+    }
+  ],
+  "judge_choice_impact": {
+    "total_simulated_weeks": 333,
+    "change_rate": 15.015015015015015
+  },
+  "final_recommendations": {
+    "recommended_voting_method": "Percent-based Method",
+    "reasoning": [
+      "Methods show moderate agreement (60-80%), choice matters",
+      "Rank method is more fan-friendly (100.0% vs 0.0%)",
+      "Percent method is fairer for controversial cases (4 vs 0)",
+      "Judges' choice has moderate impact (15.0% change)"
+    ],
+    "judges_choice_recommendation": "Optional for drama",
+    "additional_suggestions": [
+      "Consider a hybrid system: Use rank method for early weeks, switch to percent for finals",
+      "Increase transparency by publishing relative percentages (not absolute numbers)",
+      "Implement weighted scoring: Judges 60%, Fans 40% for more balanced outcomes",
+      "Add audience engagement metrics to complement fan votes"
+    ]
+  }
+}

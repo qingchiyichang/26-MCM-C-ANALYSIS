@@ -1,0 +1,409 @@
+celebrity_name,season,celebrity_age_during_season,celebrity_industry,celebrity_homestate,celebrity_homecountry/region,ballroom_partner,avg_judge_score,avg_fan_votes,survival_weeks,placement,is_finalist,total_eliminations,has_competed,age_group,industry_group,region,is_us,judge_score_normalized,fan_votes_normalized,success_score
+AJ McLean,29,42,Singer/Rapper,Florida,United States,Cheryl Burke,23.444422222222222,2627.8888888888887,11,7,0,3,9,35-45,Other,Other,True,61.85863383172091,5.62388672719412,43.86648293401869
+Aaron Carter,9,21,Singer/Rapper,Florida,United States,Karina Smirnoff,25.812462500000002,31562.4625,11,5,0,4,8,<25,Other,Other,True,68.10676121372032,67.54612597276265,68.06721839868895
+Adam Carolla,6,43,Radio Personality,California,United States,Julianne Hough,18.5,21500.0,11,9,0,8,4,35-45,Other,Other,True,48.812664907651715,46.01167315175097,46.95983439935115
+Adam Rippon,26,28,Athlete,Pennsylvania,United States,Jenna Johnson,32.75,42750.0,11,1,1,0,4,25-35,Sports,Other,True,86.41160949868075,91.48832684824903,89.40230280381508
+Adrian Peterson,32,38,Athlete,Texas,United States,Britt Stewart,19.0,1612.75,11,11,0,8,4,35-45,Sports,Other,True,50.13192612137204,3.451410505836576,32.35138621243699
+Aiden Turner,10,32,Actor/Actress,Unknown,England,Edyta Sliwinska,17.625,21250.0,11,9,0,8,4,25-35,Entertainment,Unknown,False,46.50395778364116,45.476653696498055,45.644975000769996
+Albert Reed,5,22,Model,Florida,United States,Anna Trebunskaya,21.0,16000.0,11,11,0,10,2,<25,Fashion,Other,True,55.4089709762533,34.24124513618677,44.22685902898268
+Alek Skarlatos,21,22,Military,California,United States,Lindsay Arnold,26.727263636363638,36727.26363636364,11,3,1,0,11,<25,Other,Other,True,70.52048452866396,78.59920233463036,75.0900029647211
+Alexa PenaVega,21,27,Actor/Actress,Florida,United States,Mark Ballas,28.499977777777776,34166.64444444444,11,6,0,3,9,25-35,Entertainment,Other,True,75.19783054822634,73.11927799394725,72.03469867229734
+Alexandra Raisman,16,18,Athlete,Massachusetts,United States,Mark Ballas,26.45,32650.0,11,4,0,2,10,<25,Sports,Other,True,69.78891820580475,69.87354085603113,70.8565213597117
+Alexis Ren,27,21,Social Media Personality,California,United States,Alan Bersten,26.5,36500.0,11,4,1,0,9,<25,Other,Other,True,69.92084432717678,78.11284046692607,73.39427430366621
+Alfonso Ribeiro,19,42,Actor/Actress,New York,United States,Witney Carson,36.72727272727273,46727.27272727273,11,1,1,0,11,35-45,Entertainment,Other,True,96.9057327896378,100.0,97.2028663948189
+Alix Earle,34,24,Social media personality,Florida,United States,Val Chmerkovskiy (Joey Graziadei week 9),30.136363636363637,3522.7272727272725,11,2,1,0,11,<25,Other,Other,True,79.51547133605182,7.538910505836576,59.519408819776885
+Ally Brooke,28,26,Singer/Rapper,Texas,United States,Sasha Farber,27.318181818181817,3304.5454545454545,11,3,1,0,11,25-35,Other,Other,True,72.07963540417366,7.071984435797665,54.411413032826125
+Alyson Hannigan,32,49,Actor/Actress,Washington D.C.,United States,Sasha Farber,25.545454545454547,2640.909090909091,11,5,1,0,11,45-55,Entertainment,Other,True,67.40225473734709,5.651750972762646,49.14665266050234
+Amanda Kloots,30,39,TV Personality,Ohio,United States,Alan Bersten,34.95,4140.0,11,4,1,0,10,35-45,Entertainment,Other,True,92.21635883905014,8.859922178988326,63.766156073221566
+Amber Riley,17,27,Actor/Actress,California,United States,Derek Hough,28.53028181818182,38530.281818181815,11,1,1,0,11,25-35,Entertainment,Other,True,75.27778843847446,82.45780155642024,81.1262346861633
+Amber Rose,23,32,Model,Pennsylvania,United States,Maksim Chmerkoskiy,24.833333333333332,28666.666666666668,11,9,0,6,6,25-35,Fashion,Other,True,65.52330694810907,61.348897535667966,59.91632273475492
+Amy Purdy,18,34,Athlete,Nevada,United States,Derek Hough,33.91666,43916.659999999996,11,2,1,0,10,25-35,Sports,Other,True,89.48986807387863,93.98507003891051,90.44045504861246
+Andy Dick,16,47,Comedian,South Carolina,United States,Sharna Burgess,18.928571428571427,25214.285714285714,11,7,0,5,7,45-55,Entertainment,Other,True,49.9434602336977,53.96053362979433,52.40989020578715
+Andy Grammer,21,31,Singer/Rapper,California,United States,Allison Holker,27.874975,33750.0,11,7,0,4,8,25-35,Other,Other,True,73.54874670184697,72.22762645914396,69.69266128866667
+Andy Richter,34,59,Comedian,California,United States,Emma Slater/Kaitlyn Bristowe (week 9),22.666666666666668,2533.4444444444443,11,7,0,3,9,>55,Entertainment,Other,True,59.80650835532103,5.421768266320795,42.77978465755675
+Anna Delvey,33,33,Con artist,Unknown,Russia,Ezra Sosa,17.5,2225.0,11,12,0,10,2,25-35,Other,Unknown,False,46.17414248021108,4.761673151750973,29.51557318563083
+Anne Heche,29,51,Actor/Actress,Ohio,United States,Keo Motsepe,18.0,2025.25,11,13,0,8,4,45-55,Entertainment,Other,True,47.4934036939314,4.3341926070038905,28.796959629066865
+Antonio Brown,22,27,Athlete,Florida,United States,Sharna Burgess,25.38888888888889,31333.333333333332,11,5,0,3,9,25-35,Sports,Other,True,66.98915274113165,67.05577172503241,67.36130788807554
+Antonio Sabato Jr.,19,42,Actor/Actress,Unknown,Italy,Cheryl Burke,28.5,33000.0,11,8,0,5,7,35-45,Entertainment,Unknown,False,75.19788918205805,70.62256809338521,68.78571501904459
+Apolo Anton Ohno,4,24,Athlete,Washington,United States,Julianne Hough,27.603784210526317,35624.257894736846,11,1,1,3,19,<25,Sports,Other,True,72.83320372170533,76.23868421052632,78.03820712401055
+Ariana Madix,32,38,TV Personality,Florida,United States,Pasha Pashkov,30.863636363636363,3004.5454545454545,11,3,1,0,11,35-45,Entertainment,Other,True,81.43439673782682,6.429961089494163,58.896186695761656
+Arike Ogunbowale,26,21,Athlete,Wisconsin,United States,Gleb Savchenko,27.5,37500.0,11,7,0,10,2,<25,Sports,Other,True,72.55936675461741,80.25291828793775,71.60555886369004
+Ashley Hamiliton,9,34,Actor/Actress,California,United States,Edyta Sliwinska,18.9999,1000.0,11,16,0,11,1,25-35,Entertainment,Other,True,50.131662269129286,2.140077821011673,25.707854480868146
+Audrina Patridge,11,25,TV Personality,California,United States,Tony Dovolani,24.333299999999998,27500.0,11,7,0,6,6,<25,Entertainment,Other,True,64.20395778364116,58.85214007782101,61.00762091516688
+Babyface,23,57,Singer/Rapper,Indiana,United States,Allison Holker,24.75,28000.0,11,11,0,8,4,>55,Other,Other,True,65.30343007915567,59.92217898832685,56.87836873607589
+Barbara Corcoran,25,68,Entrepreneur,New Jersey,United States,Keo Motsepe,15.5,12500.0,11,13,0,10,2,>55,Other,Other,True,40.89709762532981,26.750972762645915,32.22384064145868
+Baron Davis,34,46,Athlete,California,United States,Britt Stewart,14.0,2400.0,11,13,0,10,2,45-55,Sports,Other,True,36.93931398416886,5.136186770428015,23.760513023212837
+Barry Williams,32,68,Actor/Actress,California,United States,Peta Murgatroyd,24.6875,1934.5,11,7,0,4,8,>55,Entertainment,Other,True,65.13852242744063,4.139980544747082,45.06125537714444
+Belinda Carlisle,8,50,Singer/Rapper,California,United States,Jonathan Roberts,17.5,14000.0,11,13,0,10,2,45-55,Other,Other,True,46.17414248021108,29.961089494163424,35.82539808835457
+Bethany Mota,19,18,Social Media Personality,California,United States,Derek Hough,36.04545454545455,41772.72727272727,11,4,0,1,11,<25,Other,Other,True,95.10674022547374,89.39688715953307,89.37243626059679
+Betsey Johnson,19,72,Fashion Designer,Connecticut,United States,Tony Dovolani,26.5,27000.0,11,10,0,8,4,>55,Other,Other,True,69.92084432717678,57.78210116731517,59.79505251378294
+Bill Engvall,17,56,Comedian,Texas,United States,Emma Slater,23.409072727272726,30272.718181818185,11,4,0,1,11,>55,Entertainment,Other,True,61.76536339649796,64.78597276264591,65.31847352704276
+Bill Nye,17,57,TV Personality,Washington D.C.,United States,Tyne Stecklein,15.666666666666666,17333.333333333332,11,11,0,9,3,>55,Entertainment,Other,True,41.33685136323659,37.094682230869,38.04683035087899
+Billy Dee Williams,18,76,Actor/Actress,New York,United States,Emma Slater,15.0,25000.0,11,10,0,0,2,>55,Entertainment,Other,True,39.5778364116095,53.50194552529183,43.3395018633923
+Billy Ray Cyrus,4,45,Singer/Rapper,Kentucky,United States,Karina Smirnoff,19.0,25500.0,11,5,0,4,8,35-45,Other,Other,True,50.13192612137204,54.57198443579766,55.18755839142531
+Bindi Irwin,21,17,TV Personality,Unknown,Australia,Derek Hough,30.318181818181817,40318.181818181816,11,1,1,0,11,<25,Entertainment,Unknown,False,79.99520268649556,86.28404669260699,84.63281535102988
+Bobby Bones,27,38,Radio Personality,Arkansas,United States,Sharna Burgess,22.38888888888889,32388.88888888889,11,1,1,0,9,35-45,Other,Other,True,59.07358545880974,69.31474275832252,69.08121555690163
+Bonner Bolton,24,29,Athlete,Texas,United States,Sharna Burgess,28.4375,33687.5,11,5,0,4,8,25-35,Sports,Other,True,75.03298153034301,72.09387159533074,72.89465224377072
+Brandy,11,31,Singer/Rapper,Mississippi,United States,Maksim Chmerkoskiy,27.6111,33444.433333333334,11,4,0,3,9,25-35,Other,Other,True,72.85250659630607,71.57369001297018,72.89836030204408
+Brant Daugherty,17,28,Actor/Actress,Ohio,United States,Peta Murgatroyd,25.8125,31312.5,11,7,0,4,8,25-35,Entertainment,Other,True,68.10686015831135,67.01118677042801,65.40678611028407
+Brian Austin Green,30,48,Actor/Actress,California,United States,Sharna Burgess,23.0,2112.75,11,13,0,8,4,45-55,Entertainment,Other,True,60.68601583113457,4.521449416342413,35.449442740470005
+Bristol Palin,11,19,TV Personality,Alaska,United States,Mark Ballas,22.940457142857145,30011.885714285716,11,3,1,8,14,<25,Entertainment,Other,True,60.52891066716926,64.22777098387994,65.78278662874861
+Brooke Burke,7,37,TV Personality,Connecticut,United States,Derek Hough,26.95,36950.0,11,1,1,0,10,35-45,Entertainment,Other,True,71.10817941952506,79.07587548638132,78.02685235567692
+Brooks Nader,33,27,Model,New York,United States,Gleb Savchenko,25.125,2162.75,11,9,0,8,4,25-35,Fashion,Other,True,66.2928759894459,4.628453307392996,43.28497398694085
+Buzz Aldrin,10,80,Astronaut,New Jersey,United States,Ashly DelGrosso,13.0,15666.666666666666,11,10,0,9,3,>55,Other,Other,True,34.300791556728235,33.52788586251621,34.70876153711898
+Calvin Johnson Jr.,23,30,Athlete,Georgia,United States,Lindsay Arnold,30.939372727272726,40939.37272727273,11,3,1,0,11,25-35,Sports,Other,True,81.63422883185416,87.61344357976654,83.35114748985704
+Cameron Mathison,5,38,Actor/Actress,Unknown,Canada,Edyta Sliwinska,24.25,29937.5,11,5,0,4,8,35-45,Entertainment,Unknown,False,63.98416886543535,64.06857976653696,64.96265836267877
+Candace Cameron Bure,18,37,Actor/Actress,California,United States,Mark Ballas,30.799979999999998,40799.979999999996,11,3,1,0,10,35-45,Entertainment,Other,True,81.26643799472295,87.31513229571983,83.07775868607743
+Carlos PenaVega,21,26,Actor/Actress,Missouri,United States,Witney Carson,29.454527272727272,35909.07272727272,11,4,0,1,11,25-35,Entertainment,Other,True,77.7164307987527,76.84821011673151,76.9126784343958
+Carole Baskin,29,59,TV Personality,Texas,United States,Pasha Pashkov,13.0,1567.0,11,14,0,9,3,>55,Entertainment,Other,True,34.300791556728235,3.353501945525292,20.656446362021704
+Carson Kressley,13,41,TV Personality,Pennsylvania,United States,Anna Trebunskaya,19.4,23800.0,11,8,0,7,5,35-45,Entertainment,Other,True,51.187335092348285,50.93385214007782,50.87382318819749
+Chad Ochocinco,10,32,Athlete,Florida,United States,Cheryl Burke,22.166655555555554,28277.766666666666,11,4,0,3,9,25-35,Sports,Other,True,58.48721782468485,60.516621271076524,62.39859529366538
+Chaka Khan,21,62,Singer/Rapper,Illinois,United States,Keo Motsepe,14.0,24000.0,11,13,0,10,2,>55,Other,Other,True,36.93931398416886,51.36186770428015,37.62821730336847
+Chandler Kinney,33,24,Actor/Actress,California,United States,Brandon Armstrong,29.055555555555557,3350.0,11,3,1,0,9,<25,Entertainment,Other,True,76.66373497508063,7.1692607003891045,56.73264569765705
+Charity Lawson,32,27,TV Personality,Georgia,United States,Artem Chigvintsev,30.636363636363637,2990.909090909091,11,4,1,0,11,25-35,Entertainment,Other,True,80.83473254977214,6.400778210116731,57.33759973792109
+Charles Oakley,29,56,Athlete,Ohio,United States,Emma Slater,13.5,1100.5,11,15,0,10,2,>55,Sports,Other,True,35.62005277044855,2.3551556420233464,19.76657307783128
+Charli D'Amelio,31,18,Social Media Personality,Connecticut,United States,Mark Ballas,37.9,4560.0,11,1,1,0,10,<25,Other,Other,True,100.0,9.758754863813229,71.67762645914397
+Charlie White,18,26,Athlete,Michigan,United States,Sharna Burgess,34.166666666666664,38944.444444444445,11,5,0,3,9,25-35,Sports,Other,True,90.1495162708883,83.34414180717683,83.8280006775972
+Charlotte McKinney,20,21,Model,Florida,United States,Keo Motsepe,23.333333333333332,23000.0,11,11,0,9,3,<25,Fashion,Other,True,61.56552330694811,49.22178988326848,51.7992986184546
+Charo,24,66,Actor/Actress,Unknown,Spain,Keo Motsepe,23.333333333333332,22333.333333333332,11,11,0,9,3,>55,Entertainment,Unknown,False,61.56552330694811,47.79507133592736,51.37128305425226
+Chaz Bono,13,42,TV Personality,California,United States,Lacey Schwimmer,18.833333333333332,24166.666666666668,11,7,0,6,6,35-45,Entertainment,Other,True,49.69217238346526,51.71854734111544,51.61165039406726
+Chelsea Kane,12,22,Actor/Actress,Arizona,United States,Mark Ballas,26.76666,36766.659999999996,11,3,1,0,10,<25,Entertainment,Other,True,70.6244327176781,78.68351361867704,75.16727044444217
+Cheryl Ladd,31,71,Actor/Actress,South Dakota,United States,Louis van Amstel,22.0,2067.0,11,14,0,9,3,>55,Entertainment,Other,True,58.04749340369393,4.423540856031128,32.8508089586563
+Chris Jericho,12,40,Athlete,New York,United States,Cheryl Burke,22.333333333333332,27166.666666666668,11,7,0,6,6,35-45,Sports,Other,True,58.927000879507474,58.13878080415046,58.15513468099887
+Chris Kattan,24,46,Comedian,California,United States,Witney Carson,19.5,14000.0,11,12,0,10,2,45-55,Entertainment,Other,True,51.45118733509235,29.961089494163424,39.7139205157952
+Chris Mazdzer,26,29,Athlete,Massachusetts,United States,Witney Carson,29.0,39000.0,11,5,0,9,3,25-35,Sports,Other,True,76.51715039577837,83.46303501945526,77.04748570372577
+Chris Soules,20,33,TV Personality,Iowa,United States,Witney Carson,28.375,38375.0,11,5,0,4,8,25-35,Entertainment,Other,True,74.86807387862797,82.12548638132296,75.82168285371087
+Chrishell Stause,29,39,Actor/Actress,Kentucky,United States,Gleb Savchenko,21.375,2512.625,11,8,0,4,8,35-45,Entertainment,Other,True,56.39841688654354,5.377213035019455,39.812372353777604
+Christina Milian,17,31,Singer/Rapper,New Jersey,United States,Mark Ballas,25.0,27600.0,11,9,0,7,5,25-35,Other,Other,True,65.96306068601582,59.06614785992218,59.451374700984566
+Christine Chiu,30,38,TV Personality,Unknown,Taiwan China,Pasha Pashkov,23.333333333333332,2300.3333333333335,11,14,0,9,3,35-45,Entertainment,Unknown,False,61.56552330694811,4.922892347600519,34.75962935775421
+Chuck Liddell,9,39,Athlete,California,United States,Anna Trebunskaya,18.75,22250.0,11,11,0,8,4,35-45,Sports,Other,True,49.47229551451188,47.61673151750973,45.27116721250886
+Chuck Wicks,8,29,Singer/Rapper,Delaware,United States,Julianne Hough,22.9375,28625.0,11,6,0,4,8,25-35,Other,Other,True,60.52110817941953,61.259727626459146,61.1384723776475
+Chynna Phillips,13,43,Singer/Rapper,California,United States,Tony Dovolani,22.5,25000.0,11,9,0,8,4,35-45,Other,Other,True,59.36675461741425,53.50194552529183,54.483960966294674
+Cloris Leachman,7,82,Actor/Actress,Iowa,United States,Corky Ballas,17.5,23500.0,11,7,0,6,6,>55,Entertainment,Other,True,46.17414248021108,50.291828793774314,49.424619878237834
+Clyde Drexler,4,44,Athlete,Louisiana,United States,Elena Grinenko,15.6,21200.0,11,8,0,7,5,35-45,Sports,Other,True,41.160949868073885,45.36964980544747,44.191369875671185
+Cody Linley,7,18,Actor/Actress,Texas,United States,Julianne Hough,22.833333333333332,29277.777777777777,11,4,0,3,9,<25,Entertainment,Other,True,60.246262093227784,62.656722870730654,63.92014790783308
+Cody Rigsby,30,34,Fitness Instructor,California,United States,Cheryl Burke,31.05,3845.0,11,3,1,0,10,25-35,Other,Other,True,81.92612137203167,8.228599221789883,59.6816404525528
+Cody Simpson,18,17,Singer/Rapper,Unknown,Australia,Witney Carson,28.8,30200.0,11,9,0,7,5,<25,Other,Unknown,False,75.98944591029024,64.63035019455253,66.13382801351088
+Corbin Bleu,17,24,Actor/Actress,New York,United States,Karina Smirnoff,28.51511818181818,38515.11818181818,11,2,1,0,11,<25,Entertainment,Other,True,75.23777884384745,82.42535019455252,79.84649448028948
+Corey Feldman,34,54,Actor/Actress,California,United States,Jenna Johnson,12.0,950.5,11,13,0,10,2,45-55,Entertainment,Other,True,31.6622691292876,2.034143968871595,20.19137775530528
+Cristian de la Fuente,6,34,Actor/Actress,Unknown,Chile,Cheryl Burke,24.75,34750.0,11,3,1,0,10,25-35,Entertainment,Unknown,False,65.30343007915567,74.36770428015565,71.21202632362453
+D. L. Hughley,16,50,Comedian,Virginia,United States,Cheryl Burke,16.6,21200.0,11,9,0,7,5,45-55,Entertainment,Other,True,43.79947229551452,45.36964980544747,44.2606310893915
+Danelle Umstead,27,46,Athlete,New Mexico,United States,Artem Chigvintsev,18.25,14500.0,11,12,0,10,2,45-55,Sports,Other,True,48.15303430079156,31.03112840466926,38.385855671796556
+Danica McKellar,18,39,Actor/Actress,California,United States,Valentin Chmerkovskiy,33.125,37250.0,11,6,0,4,8,35-45,Entertainment,Other,True,87.40105540897099,79.71789883268482,80.11589735429094
+Daniel Durant,31,32,Actor/Actress,Michigan,United States,Britt Stewart,32.611111111111114,4052.777777777778,11,5,0,3,9,25-35,Entertainment,Other,True,86.0451480504251,8.673259835711198,59.37455197592591
+Danielle Fishel,34,44,Actor/Actress,California,United States,Pasha Pashkov,26.25,2637.625,11,8,0,4,8,35-45,Entertainment,Other,True,69.26121372031663,5.644722762645914,46.32402368895209
+Danny Amendola,33,39,Athlete,Texas,United States,Witney Carson,26.77777777777778,3138.8888888888887,11,5,1,0,9,35-45,Sports,Other,True,70.65376722368806,6.717466493731085,51.092123559963355
+David Alan Grier,8,52,Actor/Actress,Michigan,United States,Kym Johnson,20.8,24600.0,11,9,0,7,5,45-55,Entertainment,Other,True,54.88126649076518,52.645914396887164,51.98440756444874
+David Arquette,13,40,Actor/Actress,Virginia,United States,Kym Johnson,22.071428571428573,27428.571428571428,11,6,0,5,7,35-45,Entertainment,Other,True,58.23595929136827,58.69927737632018,59.22776285858019
+David Hasselhoff,11,58,Actor/Actress,Maryland,United States,Kym Johnson,15.0,1000.0,11,12,0,11,1,>55,Entertainment,Other,True,39.5778364116095,2.140077821011673,25.430941552108255
+David Ross,24,40,Athlete,Georgia,United States,Lindsay Arnold,31.28333,41283.33,11,2,1,0,10,35-45,Sports,Other,True,82.54176781002639,88.34953891050584,85.27574557816494
+DeMarcus Ware,27,36,Athlete,Alabama,United States,Lindsay Arnold,24.714285714285715,34714.28571428572,11,7,0,5,7,35-45,Sports,Other,True,65.2091971353185,74.29127292940522,66.14198044648082
+Debbie Gibson,25,47,Singer/Rapper,New York,United States,Alan Bersten,18.75,28750.0,11,12,0,10,2,45-55,Other,Other,True,49.47229551451188,61.52723735408561,48.19431896348162
+Debi Mazar,9,45,Actor/Actress,New York,United States,Maksim Chmerkoskiy,20.0,21333.333333333332,11,12,0,9,3,35-45,Entertainment,Other,True,52.770448548812666,45.654993514915695,45.08172232888104
+Denise Richards,8,38,Actor/Actress,Illinois,United States,Maksim Chmerkoskiy,18.333333333333332,20000.0,11,12,0,9,3,35-45,Entertainment,Other,True,48.372911169744945,42.80155642023346,42.02692251094251
+Derek Fisher,25,43,Athlete,Arkansas,United States,Sharna Burgess,20.25,22250.0,11,11,0,8,4,35-45,Sports,Other,True,53.43007915567283,47.61673151750973,47.25005903308933
+Diana Nyad,18,64,Athlete,New York,United States,Henry Byalikov,18.0,28000.0,11,12,0,10,1,>55,Sports,Other,True,47.4934036939314,59.92217898832685,46.723355543463754
+Donald Driver,14,37,Athlete,Texas,United States,Peta Murgatroyd,27.11665,37116.65,11,1,1,0,10,35-45,Sports,Other,True,71.54788918205806,79.43251945525293,78.3537004276049
+Donny Osmond,9,51,Singer/Rapper,Utah,United States,Kym Johnson,26.46662,36466.62,11,1,1,0,10,45-55,Other,Other,True,69.83277044854881,78.0414046692607,77.07880662505262
+Dorothy Hamill,16,56,Athlete,Illinois,United States,Tristan MacManus,18.0,28000.0,11,12,0,0,2,>55,Sports,Other,True,47.4934036939314,59.92217898832685,46.723355543463754
+Doug Flutie,22,53,Athlete,Maryland,United States,Karina Smirnoff,21.333333333333332,26333.333333333332,11,9,0,6,6,45-55,Sports,Other,True,56.28847845206684,56.35538261997406,53.80085401202564
+Drew Carey,18,55,Comedian,Ohio,United States,Cheryl Burke,27.5,30666.666666666668,11,8,0,6,6,45-55,Entertainment,Other,True,72.55936675461741,65.6290531776913,65.9683993306161
+Drew Lachey,2,29,Singer/Rapper,Ohio,United States,Cheryl Burke,26.136345454545452,11490.907272727272,11,1,1,9,11,25-35,Other,Other,True,68.96133365315423,24.59143579766537,60.608097565876726
+Drew Scott,25,39,TV Personality,Unknown,Canada,Emma Slater,25.2,30550.0,11,4,0,2,10,35-45,Entertainment,Unknown,False,66.49076517150397,65.37937743190662,67.85919581532397
+Dwight Howard ,33,38,Athlete,Georgia,United States,Daniella Karagach,25.428571428571427,2350.1428571428573,11,6,0,5,7,35-45,Sports,Other,True,67.09385601206182,5.029488604780434,47.55577458746504
+Dylan Efron,34,33,TV Personality,California,United States,Daniella Karagach (Rumer Willis week 9),28.98483636363636,3425.7563636363634,11,4,1,0,11,25-35,Entertainment,Other,True,76.47714080115135,7.331385214007781,55.43798596477801
+Elaine Hendrix,34,55,Actor/Actress,Georgia,United States,Alan Bersten (Rashad Jennings week 9),27.909072727272726,3352.2709090909093,11,5,1,0,11,45-55,Entertainment,Other,True,73.6387143199808,7.174120622568093,52.721593346760834
+Elisabetta Canalis,13,33,Actor/Actress,Unknown,Italy,Valentin Chmerkovskiy,18.0,13000.0,11,11,0,10,2,25-35,Entertainment,Unknown,False,47.4934036939314,27.82101167315175,38.34300534891123
+Elizabeth Berkley Lauren,17,39,Actor/Actress,Michigan,United States,Valentin Chmerkovskiy,26.555533333333333,32444.42222222222,11,6,0,3,9,35-45,Entertainment,Other,True,70.06737027264732,69.43358841331604,68.36376166031847
+Emmitt Smith,3,37,Athlete,Florida,United States,Cheryl Burke,26.8801,36880.1,11,1,1,3,19,35-45,Sports,Other,True,70.92374670184697,78.9262840466926,77.88975856493127
+Eric Roberts,33,68,Actor/Actress,California,United States,Britt Stewart,17.666666666666668,1500.3333333333333,11,10,0,9,3,>55,Entertainment,Other,True,46.61389621811786,3.21083009079118,31.770197136296282
+Erika Jayne,24,45,Singer/Rapper,Georgia,United States,Gleb Savchenko,28.0,29800.0,11,9,0,7,5,35-45,Other,Other,True,73.87862796833772,63.774319066147854,64.82160970401321
+Erin Andrews,10,32,Sports Broadcaster,Maine,United States,Maksim Chmerkoskiy,24.94998,34949.979999999996,11,3,1,0,10,25-35,Other,Other,True,65.83108179419526,74.79567704280154,71.60424400993809
+Evan Lysacek,10,24,Athlete,Illinois,United States,Anna Trebunskaya,26.288869999999996,36288.87,11,2,1,0,10,<25,Sports,Other,True,69.36377308707124,77.66100583657588,75.48018829450838
+Evander Holyfield,1,42,Athlete,Alabama,United States,Edyta Sliwinska,15.0,1600.3333333333333,11,5,0,9,3,35-45,Sports,Other,True,39.5778364116095,3.4248378728923474,34.56636956767245
+Evanna Lynch,27,27,Actor/Actress,Unknown,Ireland,Keo Motsepe,26.055555555555557,36055.555555555555,11,3,1,0,9,25-35,Entertainment,Unknown,False,68.74816769275873,77.16169476869865,73.77259227698896
+Florence Henderson,11,76,Actor/Actress,Indiana,United States,Corky Ballas,19.1,23100.0,11,8,0,7,5,>55,Entertainment,Other,True,50.395778364116104,49.43579766536965,50.028628481668946
+Floyd Mayweather Jr. ,5,30,Athlete,Michigan,United States,Karina Smirnoff,20.75,22750.0,11,9,0,8,4,25-35,Sports,Other,True,54.74934036939314,48.68677042801556,50.730701313101235
+Frankie Muniz,25,31,Actor/Actress,New Jersey,United States,Witney Carson,26.888869999999997,36888.87,11,3,1,0,10,25-35,Entertainment,Other,True,70.94688654353561,78.94505252918287,75.40695903052267
+Gabby Windey,31,31,TV Personality,Illinois,United States,Valentin Chmerkovskiy,36.25,4400.0,11,2,1,0,10,25-35,Entertainment,Other,True,95.64643799472296,9.416342412451362,68.14812172109689
+Gary Busey,21,71,Actor/Actress,Texas,United States,Anna Trebunskaya,18.125,21875.0,11,10,0,8,4,>55,Entertainment,Other,True,47.82321899736148,46.81420233463035,45.45587019906984
+Gavin DeGraw,14,35,Singer/Rapper,New York,United States,Karina Smirnoff,21.4,25800.0,11,9,0,7,5,25-35,Other,Other,True,56.464379947229546,55.21400778210117,53.546392308245125
+George Hamilton,2,66,Actor/Actress,Tennessee,United States,Edyta Sliwinska,21.666666666666668,2400.1666666666665,11,5,0,6,6,>55,Entertainment,Other,True,57.167985927880395,5.13654345006485,43.87495599895965
+Geraldo Rivera,22,72,Journalist,New York,United States,Edyta Sliwinska,13.0,12000.0,11,12,0,10,2,>55,Other,Other,True,34.300791556728235,25.680933852140075,29.85467593400614
+Gilles Marini,8,33,Actor/Actress,Unknown,France,Cheryl Burke,28.29092105263158,36276.3052631579,11,2,1,4,19,25-35,Entertainment,Unknown,False,74.6462296903208,77.63411632193325,78.11334974174036
+Ginger Zee,22,35,News Anchor,California,United States,Valentin Chmerkovskiy,27.083319999999997,37083.32,11,3,1,0,10,25-35,Other,Other,True,71.45994722955145,79.3611906614786,75.7883308132193
+Giselle Fernandez,2,44,News Anchor,Unknown,Mexico,Jonathan Roberts,23.0,2233.6666666666665,11,8,0,9,3,35-45,Other,Unknown,False,60.68601583113457,4.780220492866407,41.77707406342721
+Gladys Knight,14,67,Singer/Rapper,Georgia,United States,Tristan MacManus,22.0,26500.0,11,8,0,6,6,>55,Other,Other,True,58.04749340369393,56.71206225680934,56.03736537888976
+Hannah Brown,28,24,TV Personality,Alabama,United States,Alan Bersten,26.77270909090909,3254.544545454545,11,1,1,0,11,<25,Entertainment,Other,True,70.64039337970736,6.96497859922179,56.15969026962022
+Harry Hamlin,3,54,Actor/Actress,California,United States,Ashly DelGrosso,20.0,19666.666666666668,11,9,0,9,3,45-55,Entertainment,Other,True,52.770448548812666,42.088197146562905,47.761683418375206
+Harry Jowsey,32,26,TV Personality,Unknown,Australia,Rylee Arnold,23.22222222222222,1800.111111111111,11,6,0,3,9,25-35,Entertainment,Unknown,False,61.2723541483436,3.8523778642455686,44.291890433445474
+Hayes Grier,21,15,Social Media Personality,North Carolina,United States,Emma Slater,27.214285714285715,31928.571428571428,11,8,0,5,7,<25,Other,Other,True,71.8055032039201,68.3296275708727,66.40163987322185
+Heather Mills,4,39,Model,Unknown,England,Jonathan Roberts,22.166666666666668,26833.333333333332,11,7,0,6,6,35-45,Fashion,Unknown,False,58.487247141600704,57.425421530479895,57.721250029944315
+Heather Morris,24,30,Actor/Actress,California,United States,Maksim Chmerkoskiy,32.833333333333336,35166.666666666664,11,8,0,6,6,25-35,Entertainment,Other,True,86.63148636763414,75.25940337224384,75.89356419549023
+Heidi D'Amelio,31,50,Social Media Personality,Louisiana,United States,Artem Chigvintsev,32.875,3456.375,11,8,0,4,8,45-55,Other,Other,True,86.74142480211083,7.396911478599222,55.58978584463518
+Helio Castroneves,5,32,Racing Driver,Unknown,Brazil,Julianne Hough,25.884607692307693,33230.76153846154,11,1,1,9,13,25-35,Other,Unknown,False,68.29711792165618,71.11641574378929,74.23348368396488
+Hilaria Baldwin,34,41,Entrepreneur,New York,United States,Gleb Savchenko,20.0,2175.25,11,11,0,8,4,35-45,Other,Other,True,52.770448548812666,4.655204280155642,34.031785558453024
+Hines Ward,12,35,Athlete,Unknown,South Korea,Kym Johnson,26.76666,36766.659999999996,11,1,1,0,10,25-35,Sports,Unknown,False,70.6244327176781,78.68351361867704,77.66727044444217
+Holly Madison,8,30,TV Personality,Oregon,United States,Dmitry Chaplin,17.25,27250.0,11,11,0,8,4,25-35,Entertainment,Other,True,45.514511873350926,58.3171206225681,46.50239212344589
+Hope Solo,13,30,Athlete,Washington,United States,Maksim Chmerkoskiy,23.055533333333333,29333.333333333332,11,4,0,3,9,25-35,Sports,Other,True,60.8325417766051,62.775616083009076,64.24895571320528
+Ian Ziering,4,42,Actor/Actress,New Jersey,United States,Cheryl Burke,24.27777777777778,30055.555555555555,11,4,0,3,9,35-45,Entertainment,Other,True,64.05746115508649,64.32122784262862,66.32509893033182
+Ilona Maher,33,28,Athlete,California,United States,Alan Bersten,25.77777777777778,3083.3333333333335,11,2,1,0,9,25-35,Sports,Other,True,68.01524479624744,6.598573281452659,53.48719438255952
+Iman Shumpert,30,31,Athlete,Illinois,United States,Daniella Karagach,31.1,3815.0,11,1,1,0,10,25-35,Sports,Other,True,82.05804749340369,8.164396887159533,62.228342812849704
+Ingo Rademacher,16,41,Actor/Actress,Unknown,Germany,Kym Johnson,22.5,28666.666666666668,11,5,0,3,9,35-45,Entertainment,Unknown,False,59.36675461741425,61.348897535667966,61.83804656940751
+J.R. Martinez,13,28,Actor/Actress,Louisiana,United States,Karina Smirnoff,26.31665,36316.65,11,1,1,0,10,25-35,Entertainment,Other,True,69.43707124010554,77.72045719844358,76.78467277958585
+Jack Osbourne,17,27,TV Personality,Unknown,England,Cheryl Burke,26.909063636363637,36909.06363636364,11,3,1,0,11,25-35,Entertainment,Unknown,False,71.00016790597266,78.98826848249027,75.4465644977334
+Jack Wagner,14,52,Actor/Actress,Missouri,United States,Anna Trebunskaya,22.666666666666668,21666.666666666668,11,11,0,9,3,45-55,Entertainment,Other,True,59.80650835532103,46.36835278858625,50.06376001423639
+Jacoby Jones,16,28,Athlete,Louisiana,United States,Karina Smirnoff,25.19997,35199.97,11,3,1,0,10,25-35,Sports,Other,True,66.49068601583113,75.33067509727627,72.09454553709844
+Jake Pavelka,10,32,TV Personality,Texas,United States,Chelsie Hightower,21.333316666666665,25666.666666666668,11,7,0,6,6,25-35,Entertainment,Other,True,56.28843447669305,54.92866407263295,55.872816460136406
+Jake T. Austin,23,21,Actor/Actress,New York,United States,Jenna Johnson,23.0,16500.0,11,13,0,10,2,<25,Entertainment,Other,True,60.68601583113457,35.311284046692606,44.686393129575066
+Jaleel White,14,35,Actor/Actress,California,United States,Kym Johnson,25.928542857142855,30999.971428571425,11,7,0,5,7,25-35,Entertainment,Other,True,68.41304183942705,66.34235130628126,65.35922631159791
+James Hinchcliffe,23,29,Racing Driver,Unknown,Canada,Sharna Burgess,32.772690909090905,42772.69090909091,11,2,1,0,11,25-35,Other,Unknown,False,86.47147997121611,91.53688715953308,88.19680613346799
+James Maslow,18,23,Actor/Actress,New York,United States,Peta Murgatroyd,33.0,39200.0,11,4,0,2,10,<25,Entertainment,Other,True,87.07124010554091,83.89105058365759,83.70293522786773
+James Van Der Beek,28,42,Actor/Actress,Connecticut,United States,Emma Slater,26.549979999999998,2810.0989999999997,11,5,0,2,10,35-45,Entertainment,Other,True,70.05271767810027,6.013830544747082,50.580508002474254
+Jamie Anderson,26,27,Athlete,California,United States,Artem Chigvintsev,19.0,1000.0,11,10,0,11,1,25-35,Sports,Other,True,50.13192612137204,2.140077821011673,33.20798640698952
+Jamie Lynn Spears,32,32,Actor/Actress,Mississippi,United States,Alan Bersten,15.5,775.5,11,13,0,10,2,25-35,Entertainment,Other,True,40.89709762532981,1.6596303501945526,24.696437917723273
+Jana Kramer,23,32,Singer/Rapper,Michigan,United States,Gleb Savchenko,30.90909090909091,36863.63636363636,11,4,0,1,11,25-35,Other,Other,True,81.55432957543776,78.89105058365759,79.44447996281616
+Jane Seymour,5,56,Actor/Actress,Unknown,England,Tony Dovolani,24.428571428571427,29571.428571428572,11,6,0,5,7,>55,Entertainment,Unknown,False,64.45533358462117,63.28515842134519,63.71321431871414
+Janel Parrish,19,25,Actor/Actress,Hawaii,United States,Valentin Chmerkovskiy,36.1818,46181.799999999996,11,3,1,0,11,<25,Entertainment,Other,True,95.46649076517151,98.83264591439688,93.63303915690481
+Jason Lewis,31,51,Actor/Actress,California,United States,Peta Murgatroyd,18.0,1.0,11,16,0,11,1,45-55,Entertainment,Other,True,47.4934036939314,0.002140077821011673,23.747343870312
+Jason Mraz,32,46,Singer/Rapper,Virginia,United States,Daniella Karagach,30.863636363636363,3031.818181818182,11,2,1,0,11,45-55,Other,Other,True,81.43439673782682,6.488326848249028,60.16369642338812
+Jason Taylor,6,33,Athlete,Pennsylvania,United States,Edyta Sliwinska,26.15,36150.0,11,2,1,0,10,25-35,Sports,Other,True,68.99736147757255,77.36381322957199,75.20782470765788
+Jeannie Mai,29,41,TV Personality,California,United States,Brandon Armstrong,21.857142857142858,3007.1428571428573,11,9,0,0,7,35-45,Entertainment,Other,True,57.670561628345276,6.435519733185104,39.51593673412817
+Jeffrey Ross,7,43,Comedian,New Jersey,United States,Edyta Sliwinska,12.0,22000.0,11,13,0,11,1,35-45,Entertainment,Other,True,31.6622691292876,47.081712062256805,33.70564818332084
+Jen Affleck,34,26,TV Personality,Utah,United States,Jan Ravnik,24.428571428571427,2621.5714285714284,11,9,0,5,7,25-35,Entertainment,Other,True,64.45533358462117,5.610366870483602,42.660776853455666
+Jenn Tran,33,26,TV Personality,Florida,United States,Sasha Farber,26.25,2450.1666666666665,11,7,0,6,6,25-35,Entertainment,Other,True,69.26121372031663,5.243547341115434,47.453671062492944
+Jennie Finch Daigle,26,37,Athlete,California,United States,Keo Motsepe,27.166666666666668,24500.0,11,6,0,9,3,35-45,Sports,Other,True,71.67985927880387,52.431906614785994,64.06950162383774
+Jennie Garth,5,35,Actor/Actress,Illinois,United States,Derek Hough,25.27777777777778,31055.555555555555,11,4,0,3,9,25-35,Entertainment,Other,True,66.69598358252712,66.46130566364029,68.28638349035565
+Jennifer Grey,11,50,Actor/Actress,New York,United States,Derek Hough,27.9,37900.0,11,1,1,0,10,45-55,Entertainment,Other,True,73.61477572559366,81.10894941634241,79.89007268769956
+Jerry Rice,2,43,Athlete,Mississippi,United States,Anna Trebunskaya,22.520825000000002,3108.3325,11,2,1,0,8,35-45,Sports,Other,True,59.4217018469657,6.652073443579766,49.20647295655678
+Jerry Springer,3,62,TV Personality,Unknown,England,Kym Johnson,20.428571428571427,25857.14285714286,11,5,0,5,7,>55,Entertainment,Unknown,False,53.90124387485865,55.33629794330184,57.30151132041988
+Jesse Metcalfe,29,41,Actor/Actress,California,United States,Sharna Burgess,19.6,2160.2,11,12,0,7,5,35-45,Entertainment,Other,True,51.71503957783642,4.622996108949416,32.24441862160303
+Jessie James Decker,31,34,Singer/Rapper,Unknown,Italy,Alan Bersten,28.333333333333332,2800.1666666666665,11,10,0,6,6,25-35,Other,Unknown,False,74.75813544415128,5.99257457846952,46.6768400956165
+Jimmie Allen,30,36,Singer/Rapper,Delaware,United States,Emma Slater,30.4375,3131.375,11,7,0,4,8,35-45,Other,Other,True,80.31002638522428,6.701386186770428,53.41542904864327
+JoJo Siwa,30,18,Social Media Personality,Nebraska,United States,Jenna Johnson,35.9,4230.0,11,2,1,0,10,<25,Other,Other,True,94.72295514511873,9.052529182879377,67.57723632742318
+Joanna Krupa,9,30,Model,Unknown,Poland,Derek Hough,27.055533333333333,33055.53333333333,11,4,0,3,9,25-35,Fashion,Unknown,False,71.38663148636763,70.74141374837872,71.91573986769743
+Jodie Sweetin,22,34,Actor/Actress,California,United States,Keo Motsepe,25.8125,30937.5,11,6,0,4,8,25-35,Entertainment,Other,True,68.10686015831135,66.20865758754863,66.41602735542025
+Joe Amabile,27,32,TV Personality,Illinois,United States,Jenna Johnson,18.75,28750.0,11,6,0,4,8,25-35,Entertainment,Other,True,49.47229551451188,61.52723735408561,55.69431896348162
+Joey Fatone,4,30,Singer/Rapper,New York,United States,Kym Johnson,25.888875,33263.875,11,2,1,10,12,25-35,Other,Other,True,68.30837730870712,71.18728112840466,73.01037299287496
+Joey Graziadei,33,29,TV Personality,Louisiana,United States,Jenna Johnson,28.666666666666668,3300.0,11,1,1,0,9,25-35,Entertainment,Other,True,75.63764291996482,7.062256809338521,58.68749850278397
+Joey Lawrence,3,30,Actor/Actress,Pennsylvania,United States,Edyta Sliwinska,25.88888888888889,35888.88888888889,11,3,1,0,9,25-35,Entertainment,Other,True,68.30841395485196,76.80501513186339,73.445711516985
+Joey McIntyre,1,32,Singer/Rapper,Massachusetts,United States,Ashly DelGrosso,21.1,2660.0,11,3,1,0,5,25-35,Other,Other,True,55.67282321899737,5.69260700389105,45.794193710666
+John O'Hurley,1,50,Actor/Actress,Maine,United States,Charlotte Jorgensen,24.166666666666668,2958.3333333333335,11,2,1,0,6,45-55,Entertainment,Other,True,63.76429199648198,6.3310635538261995,51.28146506438885
+John Ratzenberger,4,59,Actor/Actress,Connecticut,United States,Edyta Sliwinska,19.071428571428573,24571.428571428572,11,6,0,5,7,>55,Entertainment,Other,True,50.320392009046365,52.58476931628683,53.435626799409235
+John Schneider,27,58,Actor/Actress,New York,United States,Emma Slater,21.642857142857142,26500.0,11,8,0,5,7,>55,Entertainment,Other,True,57.105163965322284,56.71206225680934,55.56620065970394
+Johnny Damon,26,44,Athlete,Kansas,United States,Emma Slater,18.0,28000.0,11,9,0,11,1,35-45,Sports,Other,True,47.4934036939314,59.92217898832685,50.473355543463754
+Johnny Weir,29,36,Athlete,Pennsylvania,United States,Britt Stewart,25.05,3032.5,11,6,0,2,10,35-45,Sports,Other,True,66.09498680738787,6.489785992217898,47.4944292013593
+Jonathan Bennett,19,33,Actor/Actress,Ohio,United States,Allison Holker,28.666666666666668,31833.333333333332,11,9,0,6,6,25-35,Entertainment,Other,True,75.63764291996482,68.12581063553826,67.00656465064388
+Jordan Chiles,34,24,Athlete,Texas,United States,Ezra Sosa (Apolo Anton Ohno week 9),29.5606,3490.1509090909094,11,3,1,0,11,<25,Sports,Other,True,77.99630606860158,7.469194552529183,57.48891140005955
+Jordan Fisher,25,23,Actor/Actress,Alabama,United States,Lindsay Arnold,29.5,39500.0,11,1,1,0,10,<25,Entertainment,Other,True,77.83641160949868,84.53307392996109,83.02812798373768
+Jordin Sparks,31,32,Singer/Rapper,Arizona,United States,Brandon Armstrong,31.428571428571427,3225.1428571428573,11,9,0,5,7,25-35,Other,Other,True,82.92499057670561,6.902056698165648,52.2831122978025
+Joseph Baena,31,24,Actor/Actress,California,United States,Daniella Karagach,27.8,2880.2,11,11,0,7,5,<25,Entertainment,Other,True,73.35092348284961,6.163852140077821,44.77461738344815
+Josh Norman,26,30,Athlete,South Carolina,United States,Sharna Burgess,30.5,40500.0,11,2,1,0,4,25-35,Sports,Other,True,80.47493403693932,86.67315175097276,83.73941254376149
+Josie Maran,5,29,Model,California,United States,Alec Mazo,16.0,1000.0,11,12,0,11,1,25-35,Fashion,Other,True,42.21635883905013,2.140077821011673,26.75020276582857
+Juan Pablo Di Pace,27,39,Actor/Actress,Unknown,Argentina,Cheryl Burke,27.375,32500.0,11,5,0,4,8,35-45,Entertainment,Unknown,False,72.22955145118733,69.55252918287937,70.73053448045748
+Justina Machado,29,48,Actor/Actress,Illinois,United States,Sasha Farber,25.090872727272725,3081.8154545454545,11,4,1,0,11,45-55,Entertainment,Other,True,66.20283041496762,6.5953249027237355,50.08001267830093
+Kaitlyn Bristowe,29,35,TV Personality,Unknown,Canada,Artem Chigvintsev,26.0,3168.181818181818,11,1,1,0,11,25-35,Entertainment,Unknown,False,68.60158311345647,6.780155642023346,55.08483824933524
+Karamo Brown,28,38,TV Personality,Texas,United States,Jenna Johnson,21.5,2450.1428571428573,11,8,0,5,7,35-45,Entertainment,Other,True,56.72823218997362,5.243496386881601,39.93716501105129
+Kareem Abdul-Jabbar,26,71,Athlete,New York,United States,Lindsay Arnold,23.25,14000.0,11,8,0,10,2,>55,Sports,Other,True,61.34564643799473,29.961089494163424,49.661150067246396
+Kate Flannery,28,55,Actor/Actress,Pennsylvania,United States,Pasha Pashkov,23.374975,2518.875,11,7,0,4,8,45-55,Entertainment,Other,True,61.67539577836412,5.390588521400779,43.70487444560229
+Kate Gosselin,10,35,TV Personality,Pennsylvania,United States,Tony Dovolani,15.4,20600.0,11,8,0,7,5,25-35,Entertainment,Other,True,40.633245382585756,44.08560311284047,43.54230362514502
+Katherine Jenkins,14,31,Singer/Rapper,Unknown,Wales,Mark Ballas,28.54999,38549.990000000005,11,2,1,0,10,25-35,Other,Unknown,False,75.32978891820581,82.4999785992218,79.91488803886945
+Kathy Ireland,9,46,Model,California,United States,Tony Dovolani,18.99995,15499.95,11,14,0,10,2,45-55,Fashion,Other,True,50.131794195250656,33.17109922178989,37.517226864162296
+Kel Mitchell,28,41,Actor/Actress,Illinois,United States,Witney Carson,26.409072727272726,3215.9081818181817,11,2,1,0,11,35-45,Entertainment,Other,True,69.68093067881986,6.882293774319066,54.40515347170565
+Kellie Pickler,16,26,Singer/Rapper,North Carolina,United States,Derek Hough,26.75,36750.0,11,1,1,0,10,25-35,Other,Other,True,70.58047493403694,78.64785992217898,77.63459544367217
+Kelly Monaco,1,29,Actor/Actress,Pennsylvania,United States,Alec Mazo,25.581575,24847.2,11,1,1,0,16,25-35,Entertainment,Other,True,67.49755936675463,53.17494163424124,68.4512621736497
+Kelly Osbourne,9,24,TV Personality,Unknown,England,Louis van Amstel,24.47216,34472.159999999996,11,3,1,0,10,<25,Entertainment,Unknown,False,64.57034300791557,73.77310505836576,70.66710302146751
+Kendra Wilkinson,12,25,TV Personality,California,United States,Louis van Amstel,22.214285714285715,26571.428571428572,11,6,0,5,7,<25,Entertainment,Other,True,58.612891066716934,56.86492495831017,58.86592302085152
+Kenny Mayne,2,46,Sports Broadcaster,Washington,United States,Andrea Hale,13.0,1.0,11,10,0,11,1,45-55,Other,Other,True,34.300791556728235,0.002140077821011673,24.65103780171042
+Kenya Moore,30,50,TV Personality,Michigan,United States,Brandon Armstrong,28.083333333333332,2566.8333333333335,11,10,0,6,6,45-55,Entertainment,Other,True,74.09850483729112,5.49322308690013,46.1972193447156
+Keyshawn Johnson,17,41,Athlete,California,United States,Sharna Burgess,17.5,14000.0,11,12,0,10,2,35-45,Sports,Other,True,46.17414248021108,29.961089494163424,37.07539808835457
+Kim Fields,22,46,Actor/Actress,New York,United States,Sasha Farber,24.428571428571427,29428.571428571428,11,8,0,5,7,45-55,Entertainment,Other,True,64.45533358462117,62.97943301834352,61.12149669781364
+Kim Kardashian,7,27,TV Personality,California,United States,Mark Ballas,17.75,14750.0,11,11,0,10,2,25-35,Entertainment,Other,True,46.833773087071236,31.56614785992218,39.13673090151227
+Kim Zolciak-Biermann,21,37,TV Personality,Florida,United States,Tony Dovolani,15.25,25250.0,11,11,0,0,2,35-45,Entertainment,Other,True,40.23746701846966,54.036964980544745,42.57982300339825
+Kirstie Alley,12,60,Actor/Actress,Kansas,United States,Maksim Chmerkoskiy,24.87498888888889,34874.98888888889,11,2,1,4,18,>55,Entertainment,Other,True,65.6332160656699,74.63519022913965,72.70716510157685
+Kristi Yamaguchi,6,36,Athlete,California,United States,Mark Ballas,28.2,38200.0,11,1,1,0,10,35-45,Sports,Other,True,74.40633245382587,81.75097276264592,80.47845805570671
+Kristin Cavallari,13,24,TV Personality,Colorado,United States,Mark Ballas,21.666666666666668,20666.666666666668,11,10,0,9,3,<25,Entertainment,Other,True,57.167985927880395,44.228274967574585,49.35247545421257
+Kurt Warner,11,39,Athlete,Iowa,United States,Anna Trebunskaya,23.1249875,28999.9875,11,5,0,4,8,35-45,Sports,Other,True,61.015798153034304,62.062230058365756,62.87656809402688
+Kyle Massey,11,19,Actor/Actress,Georgia,United States,Lacey Schwimmer,25.58331,35583.31,11,2,1,0,10,<25,Entertainment,Other,True,67.50213720316623,76.15105252918288,74.09638436033798
+Laila Ali,4,29,Athlete,Florida,United States,Maksim Chmerkoskiy,26.23332,36233.32,11,3,1,0,10,25-35,Sports,Other,True,69.21720316622691,77.54212451361867,74.12123893719905
+Lamar Odom,28,39,Athlete,New York,United States,Peta Murgatroyd,13.75,1625.25,11,10,0,8,4,35-45,Sports,Other,True,36.27968337730871,3.4781614785992216,26.68329013223412
+Lance Bass,7,29,Singer/Rapper,Mississippi,United States,Lacey Schwimmer,24.35,34350.0,11,3,1,0,10,25-35,Other,Other,True,64.24802110817942,73.51167315175097,70.427512499615
+Lauren Alaina,28,24,Singer/Rapper,Georgia,United States,Gleb Savchenko,25.5,3145.4545454545455,11,4,1,0,11,<25,Other,Other,True,67.28232189973615,6.7315175097276265,50.66061620278636
+Lauren Jauregui,34,29,Singer/Rapper,Florida,United States,Brandon Armstrong,17.333333333333332,1800.3333333333333,11,12,0,9,3,25-35,Other,Other,True,45.73438874230431,3.852853437094682,29.02305040228056
+Laurie Hernandez,23,16,Athlete,New Jersey,United States,Valentin Chmerkovskiy,32.98483636363637,42984.836363636365,11,1,1,0,11,<25,Sports,Other,True,87.0312305109139,91.99089494163424,89.86288373794721
+Lawrence Taylor,8,50,Athlete,Virginia,United States,Edyta Sliwinska,19.714285714285715,25428.571428571428,11,7,0,5,7,45-55,Sports,Other,True,52.01658499811535,54.41912173429683,53.58402901934672
+Lea Thompson,19,53,Actor/Actress,Minnesota,United States,Artem Chigvintsev,33.888888888888886,39000.0,11,6,0,3,9,45-55,Entertainment,Other,True,89.416593374377,83.46303501945526,82.24720719302508
+Leah Remini,17,43,Actor/Actress,New York,United States,Tony Dovolani,25.699990000000003,31549.99,11,5,0,2,10,35-45,Entertainment,Other,True,67.81000000000002,67.51943385214008,67.91083015564203
+Leeza Gibbons,4,50,TV Personality,South Carolina,United States,Tony Dovolani,19.0,22750.0,11,9,0,8,4,45-55,Entertainment,Other,True,50.13192612137204,48.68677042801556,48.42199418909069
+Lele Pons,32,27,Social Media Personality,Unknown,Venezuela,Brandon Armstrong,26.642857142857142,1978.7142857142858,11,8,0,5,7,25-35,Other,Unknown,False,70.29777610252545,4.234602556976098,46.419268818355555
+Lil' Kim,8,34,Singer/Rapper,New York,United States,Derek Hough,25.555555555555557,31666.666666666668,11,5,0,3,9,25-35,Other,Other,True,67.4289064790384,67.76913099870299,67.7951925391301
+Lindsey Stirling,25,31,Musician,California,United States,Mark Ballas,28.65,38650.0,11,2,1,0,10,25-35,Entertainment,Other,True,75.59366754617413,82.71400778210116,80.11103610771741
+Lisa Rinna,2,42,Actor/Actress,California,United States,Louis van Amstel,24.071428571428573,2678.714285714286,11,4,0,5,7,35-45,Entertainment,Other,True,63.51300414624953,5.732657031684269,48.476299182630044
+Lisa Vanderpump,16,52,TV Personality,Unknown,England,Gleb Savchenko,18.75,22000.0,11,10,0,8,4,45-55,Entertainment,Unknown,False,49.47229551451188,47.081712062256805,46.36066137593298
+Lolo Jones,19,32,Athlete,Iowa,United States,Keo Motsepe,22.0,1000.0,11,13,0,11,1,25-35,Sports,Other,True,58.04749340369393,2.140077821011673,33.41577004815046
+Louie Vito,9,21,Athlete,Ohio,United States,Chelsie Hightower,21.333299999999998,31333.3,11,8,0,6,6,<25,Sports,Other,True,56.28839050131925,67.05570038910506,58.26090536739114
+Macy Gray,9,42,Singer/Rapper,Ohio,United States,Jonathan Roberts,18.9999,28999.9,11,15,0,11,1,35-45,Other,Other,True,50.131662269129286,62.06204280155643,44.93444397503157
+Margaret Cho,11,41,Comedian,California,United States,Louis van Amstel,17.0,18000.0,11,10,0,9,3,35-45,Entertainment,Other,True,44.854881266490764,38.52140077821012,41.48386086670842
+Maria Menounos,14,33,TV Personality,Massachusetts,United States,Derek Hough,26.72221111111111,32444.433333333334,11,4,0,3,9,25-35,Entertainment,Other,True,70.50715332746995,69.43361219195849,71.08366032132253
+Marie Osmond,5,47,Singer/Rapper,Utah,United States,Jonathan Roberts,24.25,34250.0,11,3,1,0,10,45-55,Other,Other,True,63.98416886543535,73.2976653696498,70.23138404361262
+Marilu Henner,23,64,Actor/Actress,Illinois,United States,Derek Hough,28.333333333333332,33333.333333333336,11,6,0,3,9,>55,Entertainment,Other,True,74.75813544415128,71.33592736705577,71.27984593219237
+Mario,6,21,Singer/Rapper,Maryland,United States,Karina Smirnoff,25.25,30812.5,11,5,0,4,8,<25,Other,Other,True,66.62269129287598,65.94114785992218,66.84369000441464
+Mario Lopez,3,32,Actor/Actress,California,United States,Karina Smirnoff,26.866660000000003,36866.659999999996,11,2,1,0,10,25-35,Entertainment,Other,True,70.88828496042218,78.8975214007782,76.61339890044455
+Marissa Jaret Winokur,6,35,Actor/Actress,New York,United States,Tony Dovolani,23.22222222222222,29333.333333333332,11,4,0,3,9,25-35,Entertainment,Other,True,61.2723541483436,62.775616083009076,64.46886189907453
+Mark Cuban,5,49,TV Personality,Pennsylvania,United States,Kym Johnson,20.4,24400.0,11,8,0,7,5,45-55,Entertainment,Other,True,53.82585751978891,52.21789883268483,52.578298409699904
+Mark Dacascos,9,45,Actor/Actress,Hawaii,United States,Lacey Schwimmer,24.214257142857143,29857.114285714284,11,6,0,5,7,35-45,Entertainment,Other,True,63.88986053524312,63.89654808226793,63.61389469230194
+Marla Maples,22,52,TV Personality,Georgia,United States,Tony Dovolani,22.5,23250.0,11,10,0,8,4,45-55,Entertainment,Other,True,59.36675461741425,49.7568093385214,52.11042011026355
+Marlee Matlin,6,42,Actor/Actress,Illinois,United States,Fabian Sanchez,22.333333333333332,27333.333333333332,11,7,0,6,6,35-45,Entertainment,Other,True,58.927000879507474,58.495460440985724,58.26213857204945
+Martin Kove,30,75,Actor/Actress,New York,United States,Britt Stewart,14.0,1150.5,11,15,0,10,2,>55,Entertainment,Other,True,36.93931398416886,2.46215953307393,20.45830485200661
+Martina Navratilova,14,55,Athlete,Unknown,Czechoslovakia,Tony Dovolani,18.5,15500.0,11,12,0,10,2,45-55,Sports,Unknown,False,48.812664907651715,33.17120622568093,39.35769432153014
+Mary Lou Retton,27,50,Athlete,West Virginia,United States,Sasha Farber,23.666666666666668,28166.666666666668,11,9,0,6,6,45-55,Sports,Other,True,62.445030782761656,60.27885862516212,58.05617297892947
+Mary Wilson,28,75,Singer/Rapper,Nevada,United States,Brandon Armstrong,16.0,1350.5,11,12,0,10,2,>55,Other,Other,True,42.21635883905013,2.8901750972762645,26.975231948707943
+Master P,2,35,Singer/Rapper,Louisiana,United States,Ashly DelGrosso,12.5,1700.25,11,7,0,8,4,25-35,Other,Other,True,32.98153034300791,3.6386673151750974,28.832365366056486
+Matt James,30,29,Athlete,North Carolina,United States,Lindsay Arnold,23.625,3062.5,11,12,0,8,4,25-35,Sports,Other,True,62.33509234828496,6.553988326848249,38.13374267219695
+Matt Walsh,32,58,Comedian,Illinois,United States,Koko Iwasaki,12.0,1.0,11,14,0,11,1,>55,Entertainment,Other,True,31.6622691292876,0.002140077821011673,18.331776587990106
+Maureen McCormick,23,60,Actor/Actress,California,United States,Artem Chigvintsev,26.857142857142858,30857.14285714286,11,8,0,5,7,>55,Entertainment,Other,True,70.86317376554844,66.03668704836019,65.24259299728227
+Maurice Greene,7,34,Athlete,Kansas,United States,Cheryl Burke,22.4375,28312.5,11,5,0,4,8,25-35,Sports,Other,True,59.20184696569921,60.590953307392994,61.5282094750675
+Mauricio Umansky,32,53,TV Personality,Unknown,Mexico,Emma Slater,21.0,1766.8333333333333,11,9,0,6,6,45-55,Entertainment,Unknown,False,55.4089709762533,3.7811608300907906,37.58883373715389
+Mel B,5,32,Singer/Rapper,Unknown,England,Maksim Chmerkoskiy,27.23332,37233.32,11,2,1,0,10,25-35,Other,Unknown,False,71.85572559366754,79.68220233463035,77.33252349722288
+Melanie C,30,47,Singer/Rapper,Unknown,England,Gleb Savchenko,29.6,2780.2,11,11,0,7,5,45-55,Other,Unknown,False,78.10026385224275,5.949844357976653,47.08508523351437
+Melissa Gilbert,14,47,Actor/Actress,California,United States,Maksim Chmerkoskiy,23.25,33250.0,11,5,0,4,8,45-55,Entertainment,Other,True,61.34564643799473,71.15758754863813,65.77009948358881
+Melissa Joan Hart,9,33,Actor/Actress,New York,United States,Mark Ballas,22.833316666666665,27333.333333333332,11,9,0,6,6,25-35,Entertainment,Other,True,60.246218117854,58.495460440985724,56.42174719122272
+Melissa Rycroft,8,26,TV Personality,Texas,United States,Tony Dovolani,27.945747619047616,37945.747619047615,11,3,1,0,21,25-35,Entertainment,Other,True,73.7354818444528,81.2068528812303,77.4797967865955
+Melora Hardin,30,54,Actor/Actress,Texas,United States,Artem Chigvintsev,33.166666666666664,3433.4444444444443,11,6,0,3,9,45-55,Entertainment,Other,True,87.51099384344766,7.347838305231301,58.45984841329322
+Meryl Davis,18,27,Athlete,Michigan,United States,Maksim Chmerkoskiy,34.8,44800.0,11,1,1,0,10,25-35,Sports,Other,True,91.82058047493403,95.87548638132296,93.42293615186391
+Metta World Peace (Ron),13,31,Athlete,New York,United States,Peta Murgatroyd,14.0,1000.0,11,12,0,11,1,25-35,Sports,Other,True,36.93931398416886,2.140077821011673,24.111680338387934
+Michael Bolton,11,57,Singer/Rapper,Connecticut,United States,Chelsie Hightower,14.0,13500.0,11,11,0,10,2,>55,Other,Other,True,36.93931398416886,28.891050583657584,33.38697216718171
+Michael Irvin,9,43,Athlete,Florida,United States,Anna Demidova,19.357114285714285,29357.114285714284,11,7,0,5,7,35-45,Sports,Other,True,51.07418017338862,62.82650917176209,55.63504283822294
+Michael Sam,20,25,Athlete,Texas,United States,Peta Murgatroyd,27.0,27250.0,11,10,0,8,4,<25,Sports,Other,True,71.2401055408971,58.3171206225681,60.615188957218976
+Michael Waltrip,19,51,Racing Driver,Kentucky,United States,Emma Slater,25.625,31375.0,11,7,0,4,8,45-55,Other,Other,True,67.61213720316623,67.14494163424123,65.19955109185548
+"Mike ""The Miz"" Mizanin",30,40,Athlete,Ohio,United States,Witney Carson,28.928571428571427,2850.1428571428573,11,9,0,5,7,35-45,Sports,Other,True,76.32868450810403,6.099527515286271,48.744200508637896
+Mike Catherwood,12,32,Radio Personality,California,United States,Lacey Schwimmer,15.0,12000.0,11,11,0,10,2,25-35,Other,Other,True,39.5778364116095,25.680933852140075,33.74319836144677
+Milo Manheim,27,17,Actor/Actress,California,United States,Witney Carson,27.27777777777778,37277.77777777778,11,2,1,0,9,<25,Entertainment,Other,True,71.97302843740839,79.77734543882404,77.4197178503514
+Mira Sorvino,32,55,Actor/Actress,New York,United States,Gleb Savchenko,20.8,1760.2,11,10,0,7,5,45-55,Entertainment,Other,True,54.88126649076518,3.7669649805447474,36.070722739546014
+Mirai Nagasu,26,25,Athlete,California,United States,Alan Bersten,31.666666666666668,41666.666666666664,11,4,0,9,3,<25,Sports,Other,True,83.55321020228672,89.1699092088197,83.52757786378928
+Mischa Barton,22,30,Actor/Actress,Unknown,England,Artem Chigvintsev,16.333333333333332,17333.333333333332,11,11,0,9,3,25-35,Entertainment,Unknown,False,43.09586631486367,37.094682230869,38.92633782669253
+Misty May-Treanor,7,31,Athlete,California,United States,Maksim Chmerkoskiy,21.0,31000.0,11,10,0,0,2,25-35,Sports,Other,True,55.4089709762533,66.34241245136187,55.10720922353521
+Monica Aldama,29,48,TV Personality,Alabama,United States,Valentin Chmerkovskiy,22.142857142857142,2557.285714285714,11,10,0,5,7,45-55,Entertainment,Other,True,58.42442517904259,5.472790439132851,38.35404972126115
+Monica Seles,6,34,Athlete,Unknown,Yugoslavia,Jonathan Roberts,15.0,13000.0,11,11,0,10,2,25-35,Sports,Unknown,False,39.5778364116095,27.82101167315175,34.385221707750276
+Monique Coleman,3,25,Actor/Actress,South Carolina,United States,Louis van Amstel,24.9375,30500.0,11,4,0,4,8,<25,Entertainment,Other,True,65.7981530343008,65.27237354085604,67.4807885794072
+Mr. T,24,64,Actor/Actress,Illinois,United States,Kym Herjavec,23.5,24250.0,11,10,0,8,4,>55,Entertainment,Other,True,62.00527704485488,51.89688715953308,54.07170467028736
+Mya,9,29,Singer/Rapper,Washington D.C.,United States,Dmitry Chaplin,28.433299999999996,38433.3,11,2,1,0,10,25-35,Other,Other,True,75.02189973614774,82.25025291828794,79.68602574356025
+Nancy Grace,13,51,TV Personality,Georgia,United States,Tristan MacManus,21.125,27250.0,11,5,0,4,8,45-55,Entertainment,Other,True,55.73878627968338,58.3171206225681,59.114529326612114
+Nancy Kerrigan,24,47,Athlete,Massachusetts,United States,Artem Chigvintsev,32.5,36071.42857142857,11,7,0,5,7,45-55,Sports,Other,True,85.75197889182058,77.19566425792107,77.2846887232866
+Nancy McKeon,27,52,Actor/Actress,New York,United States,Valentin Chmerkovskiy,20.666666666666668,20333.333333333332,11,11,0,9,3,45-55,Entertainment,Other,True,54.52946350043975,43.514915693904015,46.56920645839108
+Nastia Liukin,20,25,Athlete,Unknown,Russia,Derek Hough,36.388888888888886,40944.444444444445,11,4,0,3,9,<25,Sports,Unknown,False,96.0128994429786,87.62429744920017,89.29373895624934
+Natalie Coughlin,9,27,Athlete,California,United States,Alec Mazo,23.999959999999998,27799.96,11,10,0,7,5,25-35,Sports,Other,True,63.32443271767809,59.49407782101167,57.010439705142545
+NeNe Leakes,18,46,TV Personality,New York,United States,Tony Dovolani,29.571428571428573,33571.42857142857,11,7,0,5,7,45-55,Entertainment,Other,True,78.02487749717302,71.84546970539188,71.81607966020408
+Nelly,29,45,Singer/Rapper,Texas,United States,Daniella Karagach,22.954545454545453,2890.909090909091,11,3,1,0,11,35-45,Other,Other,True,60.56608299352363,6.186770428015564,48.389072625166484
+Nev Schulman,29,35,Producer,New York,United States,Jenna Johnson,26.363618181818183,3199.9981818181823,11,2,1,0,11,25-35,Other,Other,True,69.56099784120893,6.8482451361867716,54.334972461460495
+Nick Carter,21,35,Singer/Rapper,New York,United States,Sharna Burgess,29.818181818181817,39818.181818181816,11,2,1,0,11,25-35,Other,Other,True,78.67594147277525,85.21400778210116,82.40217307101797
+Nick Lachey,25,43,Singer/Rapper,Kentucky,United States,Peta Murgatroyd,21.333333333333332,25500.0,11,9,0,6,6,35-45,Other,Other,True,56.28847845206684,54.57198443579766,53.26583455677272
+Nick Viall,24,36,TV Personality,Wisconsin,United States,Peta Murgatroyd,29.071428571428573,39071.42857142857,11,6,0,5,7,35-45,Entertainment,Other,True,76.7056162834527,83.61589772095608,75.93757745801318
+"Nicole ""Snooki"" Polizzi",17,25,TV Personality,Unknown,Chile,Sasha Farber,25.142857142857142,30000.0,11,8,0,5,7,<25,Entertainment,Unknown,False,66.33999246136449,64.2023346303502,62.4306966197873
+Nicole Scherzinger,10,31,Singer/Rapper,Hawaii,United States,Derek Hough,28.07776,38077.759999999995,11,1,1,0,10,25-35,Other,Other,True,74.08379947229552,81.48936964980543,80.23871063108939
+Niecy Nash,10,40,Actor/Actress,California,United States,Louis van Amstel,20.999975,27187.475,11,5,0,4,8,35-45,Entertainment,Other,True,55.40890501319261,58.18331225680934,58.909446183639105
+Nikki Bella,25,33,Athlete,California,United States,Artem Chigvintsev,24.5,29785.714285714286,11,8,0,5,7,25-35,Sports,Other,True,64.64379947229551,63.74374652584769,61.44502369390206
+Nikki Glaser,27,34,Comedian,Ohio,United States,Gleb Savchenko,17.5,1000.0,11,13,0,11,1,25-35,Entertainment,Other,True,46.17414248021108,2.140077821011673,27.479094586409044
+Noah Galloway,20,33,Motivational Speaker,Alabama,United States,Sharna Burgess,32.05,42050.0,11,3,1,0,10,25-35,Other,Other,True,84.5646437994723,89.99027237354086,85.5294036117984
+Normani,24,20,Singer/Rapper,Georgia,United States,Valentin Chmerkovskiy,35.883320000000005,45883.32,11,3,1,0,10,<25,Other,Other,True,94.67894459102904,98.19387548638132,93.04763494142891
+Nyle DiMarco,22,26,Model,New York,United States,Peta Murgatroyd,27.84998,37849.979999999996,11,1,1,0,10,25-35,Fashion,Other,True,73.4827968337731,81.0019027237354,79.79196923400717
+Olivia Jade,30,21,Social Media Personality,California,United States,Valentin Chmerkovskiy,32.625,3837.5,11,8,0,4,8,<25,Other,Other,True,86.08179419525067,8.212548638132295,55.504661689065024
+Paige VanZant,22,22,Athlete,Oregon,United States,Mark Ballas,27.76666,37766.659999999996,11,2,1,0,10,<25,Sports,Other,True,73.26295514511874,80.8235914396887,78.37855500446598
+Pamela Anderson,10,42,Model,Unknown,Canada,Damian Whitewood,22.624975,25062.475,11,6,0,16,8,35-45,Fashion,Unknown,False,59.69650395778364,53.635646887159524,58.43894604503968
+Patti LaBelle,20,70,Singer/Rapper,Pennsylvania,United States,Artem Chigvintsev,27.666666666666668,30500.0,11,8,0,6,6,>55,Other,Other,True,72.9991204925242,65.27237354085604,66.0812723085189
+Paula Deen,21,68,TV Personality,Georgia,United States,Louis van Amstel,20.25,24750.0,11,9,0,6,6,>55,Entertainment,Other,True,53.43007915567283,52.96692607003891,51.35511739884809
+Paulina Porizkova,4,41,Model,Unknown,Czechoslovakia,Alec Mazo,20.0,15000.0,11,11,0,10,2,35-45,Fashion,Unknown,False,52.770448548812666,32.1011673151751,42.26557446895886
+Penn Jillette,6,53,Magician,Massachusetts,United States,Kym Johnson,16.5,26500.0,11,12,0,10,2,45-55,Other,Other,True,43.535620052770454,56.71206225680934,43.78142870342803
+Petra Nemcova,12,31,Model,Unknown,Czechoslovakia,Dmitry Chaplin,21.2,25000.0,11,8,0,7,5,25-35,Fashion,Unknown,False,55.93667546174142,53.50194552529183,54.01892138845826
+Phaedra Parks,33,51,TV Personality,Georgia,United States,Val Chmerkovskiy,24.8,2190.2,11,8,0,7,5,45-55,Entertainment,Other,True,65.4353562005277,4.687198443579766,44.123837633337786
+Priscilla Presley,6,62,Actor/Actress,New York,United States,Louis van Amstel,22.8,26800.0,11,8,0,7,5,>55,Entertainment,Other,True,60.15831134564644,57.354085603112836,57.285381353757074
+Rachel Hunter,1,35,Model,Unknown,New Zealand,Jonathan Roberts,23.75,2150.25,11,4,0,8,4,25-35,Fashion,Unknown,False,62.66490765171504,4.6017023346303505,47.71296452624662
+Ralph Macchio,12,49,Actor/Actress,New York,United States,Karina Smirnoff,24.11111111111111,30444.444444444445,11,4,0,3,9,45-55,Entertainment,Other,True,63.617707417179716,65.1534803285776,66.35489780716314
+Randy Couture,19,51,Athlete,Washington,United States,Karina Smirnoff,28.333333333333332,26666.666666666668,11,11,0,9,3,45-55,Sports,Other,True,74.75813544415128,57.068741893644614,60.74969029016903
+Rashad Jennings,24,32,Athlete,Virginia,United States,Emma Slater,35.16666,45166.659999999996,11,1,1,0,10,25-35,Sports,Other,True,92.78802110817942,96.66016731517509,94.14206074864224
+Ray Lewis,28,44,Athlete,Florida,United States,Cheryl Burke,15.0,2500.0,11,11,0,0,2,35-45,Sports,Other,True,39.5778364116095,5.3501945525291825,27.643976571563506
+Redfoo,20,39,Singer/Rapper,California,United States,Emma Slater,26.5,16500.0,11,12,0,10,2,35-45,Other,Other,True,69.92084432717678,35.311284046692606,50.55380737759617
+Reginald VelJohnson,33,74,Actor/Actress,New York,United States,Emma Slater,17.333333333333332,2416.6666666666665,11,10,0,9,3,>55,Entertainment,Other,True,45.73438874230431,5.171854734111543,31.91875079138562
+Rick Fox,11,41,Athlete,Unknown,Canada,Cheryl Burke,25.0,28785.714285714286,11,6,0,5,7,35-45,Sports,Unknown,False,65.96306068601582,61.603668704836025,63.96263095445872
+Rick Perry,23,66,Politician,Texas,United States,Emma Slater,21.666666666666668,21000.0,11,12,0,9,3,>55,Other,Other,True,57.167985927880395,44.94163424124514,47.066483236313736
+Ricki Lake,13,42,Actor/Actress,New York,United States,Derek Hough,26.59998,36599.979999999996,11,3,1,0,10,35-45,Entertainment,Other,True,70.1846437994723,78.3268054474708,74.84036353397738
+Riker Lynch,20,23,Actor/Actress,Colorado,United States,Allison Holker,36.3,46300.0,11,2,1,0,10,<25,Entertainment,Other,True,95.77836411609498,99.08560311284047,95.11486299189963
+Rob Kardashian,13,24,TV Personality,California,United States,Cheryl Burke,24.3833,34383.3,11,2,1,0,10,<25,Entertainment,Other,True,64.33588390501319,73.58293774319067,71.74282327546379
+Robert Herjavec,20,52,Entrepreneur,Unknown,Croatia,Kym Johnson,29.8125,34812.5,11,6,0,4,8,45-55,Other,Unknown,False,78.66094986807389,74.50145914396887,74.18091267722761
+Robert Irwin,34,22,Conservationist,Unknown,Australia,Witney Carson (Xoshitl Gomez week 9),30.196963636363638,3544.696363636364,11,1,1,0,11,<25,Other,Unknown,False,79.67536579515472,7.58592607003891,60.86346071858903
+Rocco DiSpirito,7,41,TV Personality,New York,United States,Karina Smirnoff,17.875,21125.0,11,9,0,8,4,35-45,Entertainment,Other,True,47.16358839050132,45.209143968871594,45.89453738591214
+Romeo,12,21,Singer/Rapper,Louisiana,United States,Chelsie Hightower,24.375,30000.0,11,5,0,4,8,<25,Other,Other,True,64.31398416886543,64.2023346303502,65.16769247353777
+Roshon Fegan,14,20,Actor/Actress,California,United States,Chelsie Hightower,25.999975,31374.975,11,6,0,4,8,<25,Entertainment,Other,True,68.60151715039578,67.1448881322957,66.9442250148866
+Rumer Willis,20,26,Actor/Actress,Kentucky,United States,Valentin Chmerkovskiy,36.25,46250.0,11,1,1,0,10,25-35,Entertainment,Other,True,95.64643799472296,98.97859922178989,96.26679876389845
+Ryan Lochte,23,32,Athlete,New York,United States,Cheryl Burke,26.0,31625.0,11,7,0,4,8,25-35,Sports,Other,True,68.60158311345647,67.67996108949417,65.85477988357648
+Sabrina Bryan,5,23,Actor/Actress,California,United States,Mark Ballas,27.5625,31479.166666666668,11,7,0,12,12,<25,Entertainment,Other,True,72.72427440633246,67.36786640726329,67.82249712534522
+Sadie Robertson,19,17,TV Personality,Louisiana,United States,Mark Ballas,35.16665454545455,45166.65454545455,11,2,1,0,11,<25,Entertainment,Other,True,92.78800671623891,96.66015564202335,92.89205005072645
+Sailor Brinkley-Cook,28,21,Model,New York,United States,Valentin Chmerkovskiy,23.5,2733.5,11,9,0,6,6,<25,Fashion,Other,True,62.00527704485488,5.849902723735409,41.50760933954806
+Sam Champion,31,61,News Anchor,Kentucky,United States,Cheryl Burke,24.0,2525.25,11,13,0,8,4,>55,Other,Other,True,63.3245382585752,5.404231517509728,37.03353858454052
+Sara Evans,3,35,Singer/Rapper,Missouri,United States,Tony Dovolani,21.0,31000.0,11,6,0,0,5,25-35,Other,Other,True,55.4089709762533,66.34241245136187,60.10720922353521
+Sasha Pieterse,25,21,Actor/Actress,Unknown,South Africa,Gleb Savchenko,21.5,24900.0,11,10,0,7,5,<25,Entertainment,Unknown,False,56.72823218997362,53.28793774319066,51.850497417944005
+Scott Hoying,34,34,Singer/Rapper,California,United States,Rylee Arnold,21.5,2308.5,11,10,0,6,6,25-35,Other,Other,True,56.72823218997362,4.940369649805447,37.34622698992844
+Sean Avery,18,33,Athlete,Unknown,Canada,Karina Smirnoff,20.5,15500.0,11,11,0,10,2,25-35,Sports,Unknown,False,54.089709762532976,33.17120622568093,43.24621674897077
+Sean Lowe,16,29,TV Personality,Texas,United States,Peta Murgatroyd,21.5,27750.0,11,6,0,4,8,25-35,Entertainment,Other,True,56.72823218997362,59.38715953307393,58.68026395490899
+Sean Spicer,28,48,Politician,New York,United States,Lindsay Arnold,18.88888888888889,2144.5555555555557,11,6,0,3,9,45-55,Other,Other,True,49.83875696276752,4.589515780371812,38.796233215495306
+Selma Blair,31,50,Actor/Actress,Michigan,United States,Sasha Farber,31.2,3680.0,11,12,0,0,5,45-55,Entertainment,Other,True,82.32189973614777,7.875486381322958,48.52359578247077
+Shandi Finnessey,4,28,Beauty Pagent,Missouri,United States,Brian Fortuna,20.0,20000.0,11,10,0,9,3,25-35,Other,Other,True,52.770448548812666,42.80155642023346,46.72569120047637
+Shangela,31,40,TV Personality,Texas,United States,Gleb Savchenko,34.55,4242.5,11,4,1,0,10,35-45,Entertainment,Other,True,91.16094986807387,9.079280155642024,63.30425898072954
+Shanna Moakler,3,31,Model,Rhode Island,United States,Jesse DeSoto,20.0,14500.0,11,10,0,10,2,25-35,Fashion,Other,True,52.770448548812666,31.03112840466926,43.19456279580711
+Shannen Doherty,10,38,Actor/Actress,Tennessee,United States,Mark Ballas,19.0,14500.0,11,11,0,10,2,35-45,Entertainment,Other,True,50.13192612137204,31.03112840466926,40.6253015820868
+Shannon Elizabeth,6,34,Actor/Actress,Texas,United States,Derek Hough,24.214285714285715,29285.714285714286,11,6,0,5,7,25-35,Entertainment,Other,True,63.889935921598195,62.673707615341854,63.24708024540165
+Shawn Johnson,8,17,Athlete,Iowa,United States,Mark Ballas,27.83463809523809,37834.63809523809,11,1,1,0,21,<25,Sports,Other,True,73.44231687397912,80.96906985362237,79.76187939307627
+Sherri Sheperd,14,44,Actor/Actress,Illinois,United States,Valentin Chmerkovskiy,22.75,25250.0,11,10,0,8,4,35-45,Entertainment,Other,True,60.02638522427441,54.036964980544745,53.72428210630063
+Simone Biles,24,20,Athlete,Ohio,United States,Sasha Farber,35.166666666666664,39722.22222222222,11,4,0,3,9,<25,Sports,Other,True,92.78803869832893,85.00864677907478,86.8966133828869
+Skai Jackson,29,18,Actor/Actress,New York,United States,Alan Bersten,23.54996,2655.097,11,5,0,2,10,<25,Entertainment,Other,True,62.137097625329815,5.682114202334631,46.523183073365296
+Stacy Keibler,2,26,Athlete,Maryland,United States,Tony Dovolani,27.520812499999998,3558.33125,11,3,1,0,8,25-35,Sports,Other,True,72.61428100263852,7.615105787937744,54.841672237700585
+Stephen Nedoroscik,33,26,Athlete,Florida,United States,Rylee Arnold,26.88888888888889,3161.1111111111113,11,4,1,0,9,25-35,Sports,Other,True,70.94693638229259,6.7650237786424565,52.50297532473903
+Steve Guttenberg,6,49,Actor/Actress,New York,United States,Anna Trebunskaya,18.333333333333332,18333.333333333332,11,10,0,9,3,45-55,Entertainment,Other,True,48.372911169744945,39.23476005188068,43.456883600436676
+Steve Wozniak,8,58,Entrepreneur,California,United States,Karina Smirnoff,13.0,17750.0,11,10,0,8,4,>55,Other,Other,True,34.300791556728235,37.9863813229572,36.04631017525128
+Steve-O,8,34,TV Personality,Unknown,England,Lacey Schwimmer,15.833333333333334,21666.666666666668,11,8,0,6,6,25-35,Entertainment,Unknown,False,41.77660510114336,46.36835278858625,44.79880838714755
+Sugar Ray Leonard,12,54,Athlete,North Carolina,United States,Anna Trebunskaya,18.75,21250.0,11,9,0,8,4,45-55,Sports,Other,True,49.47229551451188,45.476653696498055,47.129143866205354
+Suni Lee,30,18,Athlete,Minnesota,United States,Sasha Farber,32.94444444444444,3933.3333333333335,11,5,0,3,9,<25,Sports,Other,True,86.92465552623864,8.417639429312581,59.737619591913095
+Susan Lucci,7,61,Actor/Actress,New York,United States,Tony Dovolani,21.928571428571427,27214.285714285714,11,6,0,5,7,>55,Entertainment,Other,True,57.8590275160196,58.24068927181767,58.9017205395551
+Suzanne Somers,20,68,Actor/Actress,California,United States,Tony Dovolani,26.8,29400.0,11,9,0,7,5,>55,Entertainment,Other,True,70.71240105540898,62.91828793774319,62.981686909027445
+Tamar Braxton,21,38,Singer/Rapper,Maryland,United States,Valentin Chmerkovskiy,28.444444444444443,38444.444444444445,11,5,0,0,9,35-45,Other,Other,True,75.05130460275579,82.27410289667098,75.95788317037919
+Tatum O'Neal,2,42,Actor/Actress,California,United States,Nick Kosovich,20.0,1650.5,11,9,0,10,2,35-45,Entertainment,Other,True,52.770448548812666,3.5321984435797664,36.19488380748027
+Tavis Smiley,19,50,Radio Personality,Mississippi,United States,Sharna Burgess,28.5,20000.0,11,12,0,10,2,45-55,Other,Other,True,75.19788918205805,42.80155642023346,55.43941151709906
+Ted McGinley,7,50,Actor/Actress,California,United States,Inna Brayer,18.5,1000.0,11,12,0,11,1,45-55,Entertainment,Other,True,48.812664907651715,2.140077821011673,30.04835580012936
+Teresa Giudice,31,50,TV Personality,New Jersey,United States,Pasha Pashkov,21.5,1500.5,11,15,0,10,2,45-55,Entertainment,Other,True,56.72823218997362,3.2111867704280157,30.577472126115214
+Terra Jole,23,36,TV Personality,Texas,United States,Sasha Farber,29.45,35550.0,11,5,0,2,10,35-45,Entertainment,Other,True,77.70448548812665,76.07976653696498,75.42617270515282
+Terrell Owens,25,43,Athlete,Alabama,United States,Cheryl Burke,23.9375,29625.0,11,6,0,4,8,35-45,Sports,Other,True,63.15963060686016,63.39980544747081,63.09975693767132
+The Situation,11,28,TV Personality,New York,United States,Karina Smirnoff,16.75,21000.0,11,9,0,8,4,25-35,Entertainment,Other,True,44.19525065963061,44.94163424124514,44.33011560218885
+Tia Carrere,2,39,Actor/Actress,Hawaii,United States,Maksim Chmerkoskiy,23.0,2360.2,11,6,0,7,5,35-45,Entertainment,Other,True,60.68601583113457,5.05101167315175,44.35831141751281
+Tinashe,27,25,Singer/Rapper,Kentucky,United States,Brandon Armstrong,25.5,26750.0,11,10,0,8,4,<25,Other,Other,True,67.28232189973615,57.247081712062254,58.315285463486745
+Tom DeLay,9,62,Politician,Texas,United States,Cheryl Burke,17.666633333333333,27666.63333333333,11,13,0,0,3,>55,Other,Other,True,46.613808267370274,59.20874837872891,44.81952864730381
+Tommy Chong,19,76,Comedian,Unknown,Canada,Peta Murgatroyd,28.65,34650.0,11,5,0,2,10,>55,Entertainment,Unknown,False,75.59366754617413,74.15369649805447,73.79294272250341
+Toni Braxton,7,40,Singer/Rapper,Maryland,United States,Alec Mazo,22.3,26100.0,11,8,0,7,5,35-45,Other,Other,True,58.83905013192613,55.85603112840467,56.176334404484464
+Tonya Harding,26,47,Athlete,Oregon,United States,Sasha Farber,29.75,39750.0,11,3,1,0,4,45-55,Sports,Other,True,78.49604221635884,85.068093385214,81.01844912374362
+Tori Spelling,33,51,Actor/Actress,California,United States,Pasha Pashkov,18.0,1350.5,11,12,0,10,2,45-55,Entertainment,Other,True,47.4934036939314,2.8901750972762645,29.613754376148577
+Trevor Donovan,31,39,Actor/Actress,California,United States,Emma Slater,31.833333333333332,3489.0,11,6,0,3,9,35-45,Entertainment,Other,True,83.99296394019349,7.466731517509729,56.736501425349665
+Trista Sutter,1,32,TV Personality,Indiana,United States,Louis van Amstel,18.5,1400.5,11,6,0,10,2,25-35,Entertainment,Other,True,48.812664907651715,2.9971789883268483,37.805486150323915
+Tucker Carlson,3,37,TV Personality,California,United States,Elena Grinenko,12.0,1000.0,11,11,0,11,1,35-45,Entertainment,Other,True,31.6622691292876,2.140077821011673,22.723157910947304
+Ty Murray,8,39,Athlete,Arizona,United States,Chelsie Hightower,21.8,28500.0,11,4,0,2,10,35-45,Sports,Other,True,57.519788918205805,60.99221789883268,62.0575598287527
+Tyson Beckford,32,52,Model,New York,United States,Jenna Johnson,16.666666666666668,1233.6666666666667,11,12,0,9,3,45-55,Fashion,Other,True,43.975373790677224,2.640142671854734,27.779729696895032
+Valerie Harper,17,74,Actor/Actress,New York,United States,Tristan MacManus,18.5,21750.0,11,10,0,8,4,>55,Entertainment,Other,True,48.812664907651715,46.54669260700389,45.870340235927024
+Vanessa Lachey,25,36,TV Personality,Unknown,Philippines,Maksim Chmerkoskiy,25.5,35500.0,11,7,0,5,7,35-45,Entertainment,Unknown,False,67.28232189973615,75.9727626459144,67.6829897436424
+Vanilla Ice,23,48,Singer/Rapper,Texas,United States,Witney Carson,24.25,34250.0,11,10,0,8,4,45-55,Other,Other,True,63.98416886543535,73.2976653696498,61.48138404361262
+Veron Davis,29,36,Athlete,Washington D.C.,United States,Peta Murgatroyd,20.166666666666668,2283.5,11,11,0,6,6,35-45,Sports,Other,True,53.21020228671944,4.886867704280156,34.32116145464377
+Victor Espinoza,21,43,Athlete,Unknown,Mexico,Karina Smirnoff,16.75,13000.0,11,12,0,10,2,35-45,Sports,Unknown,False,44.19525065963061,27.82101167315175,35.44392883176083
+Victor Ortiz,16,26,Athlete,Kansas,United States,Lindsay Arnold,19.666666666666668,24833.333333333332,11,8,0,6,6,25-35,Sports,Other,True,51.890941072999134,53.14526588845655,51.88905030303653
+Victoria Arlen,25,22,Athlete,New Hamshire,United States,Valentin Chmerkovskiy,25.38888888888889,31277.777777777777,11,5,0,3,9,<25,Sports,Other,True,66.98915274113165,66.93687851275399,67.32563992439202
+Vinny Guadagnino,31,34,TV Personality,New York,United States,Koko Iwasaki,26.9375,3431.25,11,7,0,4,8,25-35,Entertainment,Other,True,71.07519788918206,7.343142023346304,48.99054155159492
+Vivica A. Fox,3,42,Actor/Actress,Indiana,United States,Nick Kosovich,24.25,26000.0,11,8,0,8,4,35-45,Entertainment,Other,True,63.98416886543535,55.6420233463035,58.68469143660873
+Von Miller,22,27,Athlete,Texas,United States,Witney Carson,24.571428571428573,34571.42857142857,11,7,0,5,7,25-35,Sports,Other,True,64.83226535996985,73.98554752640356,65.86179693790599
+Wanya Morris,22,42,Singer/Rapper,Pennsylvania,United States,Lindsay Arnold,27.5,37500.0,11,4,0,3,9,35-45,Other,Other,True,72.55936675461741,80.25291828793775,75.35555886369004
+Warren Sapp,7,35,Athlete,Florida,United States,Kym Johnson,24.25,34250.0,11,2,1,0,10,25-35,Sports,Other,True,63.98416886543535,73.2976653696498,71.48138404361262
+Wayne Brady,31,50,Comedian,Georgia,United States,Witney Carson,36.25,4400.0,11,3,1,0,10,45-55,Entertainment,Other,True,95.64643799472296,9.416342412451362,66.89812172109689
+Wayne Newton,5,65,Singer/Rapper,Virginia,United States,Cheryl Burke,17.333333333333332,18333.333333333332,11,10,0,9,3,>55,Other,Other,True,45.73438874230431,39.23476005188068,42.13762238671636
+Wendy Williams,12,46,TV Personality,New Jersey,United States,Tony Dovolani,15.333333333333334,17333.333333333332,11,10,0,9,3,45-55,Entertainment,Other,True,40.45734388742305,37.094682230869,38.85707661297222
+Whitney Leavitt,34,32,TV Personality,Utah,United States,Mark Ballas,31.05,3340.1,11,6,0,2,10,25-35,Entertainment,Other,True,81.92612137203167,7.14807392996109,55.607482865004165
+Willa Ford,3,25,Singer/Rapper,Florida,United States,Maksim Chmerkoskiy,24.4,27200.0,11,7,0,7,5,<25,Other,Other,True,64.37994722955145,58.210116731517516,60.90300863423098
+William Levy,14,31,Actor/Actress,Unknown,Cuba,Cheryl Burke,27.76666,37766.659999999996,11,3,1,0,10,25-35,Entertainment,Unknown,False,73.26295514511874,80.8235914396887,77.12855500446598
+Willow Shields,20,14,Actor/Actress,New Mexico,United States,Mark Ballas,33.92857142857143,37071.42857142857,11,7,0,5,7,<25,Entertainment,Other,True,89.52129664530722,79.33574207893274,79.81137094633343
+Wynonna Judd,16,48,Singer/Rapper,Kentucky,United States,Tony Dovolani,17.0,19000.0,11,11,0,9,3,45-55,Other,Other,True,44.854881266490764,40.66147859922179,40.875884213011915
+Xochitl Gomez,32,17,Actor/Actress,California,United States,Valentin Chmerkovskiy,31.727272727272727,3063.6363636363635,11,1,1,0,11,<25,Entertainment,Other,True,83.71312065243464,6.556420233463036,62.57348639625623
+Zendaya,16,16,Actor/Actress,California,United States,Valentin Chmerkovskiy,27.299979999999998,37299.979999999996,11,2,1,0,10,<25,Entertainment,Other,True,72.03160949868074,79.82485992217899,77.46326272599407

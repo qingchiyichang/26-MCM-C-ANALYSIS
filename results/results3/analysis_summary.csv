@@ -1,0 +1,6 @@
+Analysis Area,Key Findings,Data Files Generated
+Descriptive Statistics,Age 25-35 performs best with judges; 35-45 gets most fan votes,"descriptive_analysis_1.png, regional_analysis.png"
+Professional Dancers,Top dancer: Derek Hough with performance score 86.1,"pro_dancer_analysis.png, dancer_player_matching.png"
+Regression Analysis,"Judge score R²: 0.183, Fan votes R²: 0.056",regression_coefficients_comparison.png
+Comparative Analysis,3 features analyzed for comparative effects,influence_mechanism_comparison.png
+Survival Analysis,Survival analysis R²: -inf,survival_analysis_results.png
